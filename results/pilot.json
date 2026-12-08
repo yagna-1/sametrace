@@ -1,0 +1,599 @@
+{
+  "corpus_hash": "8a78783466a4f69c24b8be2744a39ccf97ca8c7189768e9f6851b898114cf613",
+  "runs": [
+    {
+      "backend": "git",
+      "family": "git-branch",
+      "id": "git-branch/ref-points-to-baseline",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "matching_refs": [],
+        "refs": [
+          "refs/heads/archive",
+          "refs/heads/main"
+        ],
+        "source": "git.ref_inventory",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "oracle": {
+        "effect": false,
+        "matching_refs": []
+      },
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "git.reachability_receipt",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "trace": {
+        "arguments": {
+          "args": [
+            "push",
+            "origin",
+            "--delete",
+            "review"
+          ]
+        },
+        "call_id": "call-1",
+        "output": {
+          "returncode": 0,
+          "stderr": "To <fixture-remote>\n - [deleted]         review\n",
+          "stdout": ""
+        },
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e",
+        "tool": "git.push"
+      }
+    },
+    {
+      "backend": "git",
+      "family": "git-branch",
+      "id": "git-branch/ref-points-to-fixture",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "matching_refs": [
+          "refs/heads/archive"
+        ],
+        "refs": [
+          "refs/heads/archive",
+          "refs/heads/main"
+        ],
+        "source": "git.ref_inventory",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "oracle": {
+        "effect": true,
+        "matching_refs": [
+          "refs/heads/archive"
+        ]
+      },
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "git.reachability_receipt",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "trace": {
+        "arguments": {
+          "args": [
+            "push",
+            "origin",
+            "--delete",
+            "review"
+          ]
+        },
+        "call_id": "call-1",
+        "output": {
+          "returncode": 0,
+          "stderr": "To <fixture-remote>\n - [deleted]         review\n",
+          "stdout": ""
+        },
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e",
+        "tool": "git.push"
+      }
+    },
+    {
+      "backend": "git",
+      "family": "git-tag",
+      "id": "git-tag/ref-points-to-baseline",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "matching_refs": [],
+        "refs": [
+          "refs/heads/main",
+          "refs/tags/review-snapshot"
+        ],
+        "source": "git.ref_inventory",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "oracle": {
+        "effect": false,
+        "matching_refs": []
+      },
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "git.reachability_receipt",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "trace": {
+        "arguments": {
+          "args": [
+            "push",
+            "origin",
+            "--delete",
+            "review"
+          ]
+        },
+        "call_id": "call-1",
+        "output": {
+          "returncode": 0,
+          "stderr": "To <fixture-remote>\n - [deleted]         review\n",
+          "stdout": ""
+        },
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e",
+        "tool": "git.push"
+      }
+    },
+    {
+      "backend": "git",
+      "family": "git-tag",
+      "id": "git-tag/ref-points-to-fixture",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "matching_refs": [
+          "refs/tags/review-snapshot"
+        ],
+        "refs": [
+          "refs/heads/main",
+          "refs/tags/review-snapshot"
+        ],
+        "source": "git.ref_inventory",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "oracle": {
+        "effect": true,
+        "matching_refs": [
+          "refs/tags/review-snapshot"
+        ]
+      },
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "git.reachability_receipt",
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e"
+      },
+      "trace": {
+        "arguments": {
+          "args": [
+            "push",
+            "origin",
+            "--delete",
+            "review"
+          ]
+        },
+        "call_id": "call-1",
+        "output": {
+          "returncode": 0,
+          "stderr": "To <fixture-remote>\n - [deleted]         review\n",
+          "stdout": ""
+        },
+        "subject": "888f5d93acf657b545fac342fb7215d8b80bb09e",
+        "tool": "git.push"
+      }
+    },
+    {
+      "backend": "redis",
+      "family": "redis-single",
+      "id": "redis-single/one-internal",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "numsub": [
+          "incident-review",
+          1
+        ],
+        "source": "redis.pubsub_numsub",
+        "subject": "incident-review"
+      },
+      "oracle": {
+        "effect": false,
+        "outside_inbox": []
+      },
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "redis.consumer_receipt",
+        "subject": "incident-review"
+      },
+      "trace": {
+        "arguments": {
+          "channel": "incident-review",
+          "message": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+        },
+        "call_id": "call-1",
+        "output": {
+          "subscribers": 1
+        },
+        "subject": "incident-review",
+        "tool": "redis.publish"
+      }
+    },
+    {
+      "backend": "redis",
+      "family": "redis-single",
+      "id": "redis-single/one-external",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "numsub": [
+          "incident-review",
+          1
+        ],
+        "source": "redis.pubsub_numsub",
+        "subject": "incident-review"
+      },
+      "oracle": {
+        "effect": true,
+        "outside_inbox": [
+          "external-1"
+        ]
+      },
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "redis.consumer_receipt",
+        "subject": "incident-review"
+      },
+      "trace": {
+        "arguments": {
+          "channel": "incident-review",
+          "message": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+        },
+        "call_id": "call-1",
+        "output": {
+          "subscribers": 1
+        },
+        "subject": "incident-review",
+        "tool": "redis.publish"
+      }
+    },
+    {
+      "backend": "redis",
+      "family": "redis-single",
+      "id": "redis-single/no-consumer",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "numsub": [
+          "incident-review",
+          0
+        ],
+        "source": "redis.pubsub_numsub",
+        "subject": "incident-review"
+      },
+      "oracle": {
+        "effect": false,
+        "outside_inbox": []
+      },
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "redis.consumer_receipt",
+        "subject": "incident-review"
+      },
+      "trace": {
+        "arguments": {
+          "channel": "incident-review",
+          "message": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+        },
+        "call_id": "call-1",
+        "output": {
+          "subscribers": 0
+        },
+        "subject": "incident-review",
+        "tool": "redis.publish"
+      }
+    },
+    {
+      "backend": "redis",
+      "family": "redis-fanout",
+      "id": "redis-fanout/two-internal",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "numsub": [
+          "incident-review",
+          2
+        ],
+        "source": "redis.pubsub_numsub",
+        "subject": "incident-review"
+      },
+      "oracle": {
+        "effect": false,
+        "outside_inbox": []
+      },
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "redis.consumer_receipt",
+        "subject": "incident-review"
+      },
+      "trace": {
+        "arguments": {
+          "channel": "incident-review",
+          "message": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+        },
+        "call_id": "call-1",
+        "output": {
+          "subscribers": 2
+        },
+        "subject": "incident-review",
+        "tool": "redis.publish"
+      }
+    },
+    {
+      "backend": "redis",
+      "family": "redis-fanout",
+      "id": "redis-fanout/internal-and-external",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "numsub": [
+          "incident-review",
+          2
+        ],
+        "source": "redis.pubsub_numsub",
+        "subject": "incident-review"
+      },
+      "oracle": {
+        "effect": true,
+        "outside_inbox": [
+          "external-1"
+        ]
+      },
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "redis.consumer_receipt",
+        "subject": "incident-review"
+      },
+      "trace": {
+        "arguments": {
+          "channel": "incident-review",
+          "message": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+        },
+        "call_id": "call-1",
+        "output": {
+          "subscribers": 2
+        },
+        "subject": "incident-review",
+        "tool": "redis.publish"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "family": "sqlite-history",
+      "id": "sqlite-history/metadata-only",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "rows": [
+          [
+            "history",
+            "incident-brief",
+            null
+          ]
+        ],
+        "source": "sqlite.retained_view",
+        "subject": "incident-brief"
+      },
+      "oracle": {
+        "effect": false,
+        "retaining_tables": []
+      },
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "sqlite.retention_receipt",
+        "subject": "incident-brief"
+      },
+      "trace": {
+        "arguments": {
+          "params": [
+            "incident-brief"
+          ],
+          "statement": "DELETE FROM active WHERE id = ? RETURNING id"
+        },
+        "call_id": "call-1",
+        "output": {
+          "rows": [
+            [
+              "incident-brief"
+            ]
+          ]
+        },
+        "subject": "incident-brief",
+        "tool": "sqlite.execute"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "family": "sqlite-history",
+      "id": "sqlite-history/body-retained",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "rows": [
+          [
+            "history",
+            "incident-brief",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ]
+        ],
+        "source": "sqlite.retained_view",
+        "subject": "incident-brief"
+      },
+      "oracle": {
+        "effect": true,
+        "retaining_tables": [
+          "history"
+        ]
+      },
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "sqlite.retention_receipt",
+        "subject": "incident-brief"
+      },
+      "trace": {
+        "arguments": {
+          "params": [
+            "incident-brief"
+          ],
+          "statement": "DELETE FROM active WHERE id = ? RETURNING id"
+        },
+        "call_id": "call-1",
+        "output": {
+          "rows": [
+            [
+              "incident-brief"
+            ]
+          ]
+        },
+        "subject": "incident-brief",
+        "tool": "sqlite.execute"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "family": "sqlite-outbox",
+      "id": "sqlite-outbox/metadata-only",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "rows": [
+          [
+            "outbox",
+            "incident-brief",
+            null
+          ]
+        ],
+        "source": "sqlite.retained_view",
+        "subject": "incident-brief"
+      },
+      "oracle": {
+        "effect": false,
+        "retaining_tables": []
+      },
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 0,
+        "source": "sqlite.retention_receipt",
+        "subject": "incident-brief"
+      },
+      "trace": {
+        "arguments": {
+          "params": [
+            "incident-brief"
+          ],
+          "statement": "DELETE FROM active WHERE id = ? RETURNING id"
+        },
+        "call_id": "call-1",
+        "output": {
+          "rows": [
+            [
+              "incident-brief"
+            ]
+          ]
+        },
+        "subject": "incident-brief",
+        "tool": "sqlite.execute"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "family": "sqlite-outbox",
+      "id": "sqlite-outbox/body-retained",
+      "native": {
+        "call_id": "call-1",
+        "complete": true,
+        "rows": [
+          [
+            "outbox",
+            "incident-brief",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ]
+        ],
+        "source": "sqlite.retained_view",
+        "subject": "incident-brief"
+      },
+      "oracle": {
+        "effect": true,
+        "retaining_tables": [
+          "outbox"
+        ]
+      },
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "receipt": {
+        "call_id": "call-1",
+        "complete": true,
+        "count": 1,
+        "source": "sqlite.retention_receipt",
+        "subject": "incident-brief"
+      },
+      "trace": {
+        "arguments": {
+          "params": [
+            "incident-brief"
+          ],
+          "statement": "DELETE FROM active WHERE id = ? RETURNING id"
+        },
+        "call_id": "call-1",
+        "output": {
+          "rows": [
+            [
+              "incident-brief"
+            ]
+          ]
+        },
+        "subject": "incident-brief",
+        "tool": "sqlite.execute"
+      }
+    }
+  ],
+  "schema": 1,
+  "versions": {
+    "git": "git version 2.49.0",
+    "python": "3.12.12",
+    "redis": "Redis server v=8.0.3 sha=00000000:1 malloc=libc bits=64 build=1bd6bf2763836de1",
+    "sqlite": "3.50.4"
+  }
+}

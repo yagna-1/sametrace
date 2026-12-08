@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sametrace-bench"
+version = "0.1.0"
+description = "Replayable tests for what agent incident evidence can establish"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+sdk = ["openai-agents==0.26.2"]
+
+[project.scripts]
+sametrace = "sametrace.cli:main"
+
+[tool.setuptools]
+packages = ["sametrace"]
+
+[tool.setuptools.package-data]
+sametrace = ["demo.html"]

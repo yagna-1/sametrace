@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SameTrace | Evidence from real agent workflows</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #0e151d;
+    --panel: #141f2b;
+    --ink: #eef3f6;
+    --muted: #a9b9c6;
+    --line: #334354;
+    --accent: #acdfeb;
+    --clear: #b4e1be;
+    --present: #ffba99;
+    --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-family: system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: var(--background); }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px clamp(18px, 5vw, 64px) 56px; }
+  header { border-bottom: 1px solid var(--line); padding: 12px 0 36px; }
+  .brand { color: var(--accent); font: 650 0.9rem var(--mono); letter-spacing: 0.11em; }
+  h1 { margin: 24px 0 15px; font-size: clamp(2.8rem, 7.6vw, 6.4rem); line-height: 0.98; letter-spacing: -0.066em; }
+  h1 span { display: block; color: var(--accent); }
+  header p { margin-bottom: 0; max-width: 60ch; color: var(--muted); }
+  h2 { margin: 0 0 13px; font-size: 1.48rem; letter-spacing: -0.02em; }
+  h3 { margin: 0 0 10px; font-size: 1rem; }
+  p { line-height: 1.55; }
+  section { margin-top: 34px; }
+  .choice, .switches { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+  .choice { justify-content: space-between; }
+  label, .small { color: var(--muted); font-size: 0.88rem; }
+  select, button {
+    min-height: 42px; background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+    border-radius: 6px; padding: 8px 13px; font: inherit;
+  }
+  button { cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--background); font-weight: 650; border-color: var(--accent); }
+  button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .surface { margin-top: 15px; border: 1px solid var(--line); background: var(--panel); border-radius: 10px; padding: 18px; }
+  .proof { color: var(--muted); font: 0.78rem var(--mono); overflow-wrap: anywhere; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 0.82rem/1.55 var(--mono); margin: 12px 0 0; }
+  .question { margin: 18px 0 14px; max-width: 70ch; }
+  .worlds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .worlds div { min-width: 0; }
+  .worlds p { margin: 4px 0; }
+  .absence { color: var(--clear); }
+  .presence { color: var(--present); }
+  .switches { margin: 18px 0 0; }
+  .score { display: grid; grid-template-columns: minmax(105px, 1.1fr) minmax(90px, 1fr) 54px; gap: 12px; padding: 12px 0; align-items: center; }
+  .score + .score { border-top: 1px solid var(--line); }
+  .score span:last-child { font: 0.85rem var(--mono); text-align: right; }
+  .track { height: 9px; background: var(--line); border-radius: 5px; overflow: hidden; }
+  .track > span { display: block; height: 100%; background: var(--accent); border-radius: 5px; }
+  footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); }
+  [hidden] { display: none !important; }
+  @media (max-width: 600px) { .worlds { grid-template-columns: 1fr; gap: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">SAMETRACE</div>
+    <h1>Same trace.<span>Different outcome.</span></h1>
+    <p>Which records let you prove what an AI agent actually changed?</p>
+  </header>
+  <section aria-labelledby="experiment-title">
+    <div class="choice">
+      <h2 id="experiment-title">Replay two runs</h2>
+      <div><label for="case">Workflow</label> <select id="case"></select></div>
+    </div>
+    <p class="question" id="question"></p>
+    <div class="surface">
+      <h3>Identical tool evidence</h3>
+      <div class="proof" id="packet-hash"></div>
+      <pre id="trace"></pre>
+    </div>
+    <div class="switches">
+      <button id="reveal" class="primary" type="button" aria-controls="provider" aria-expanded="false">Reveal provider state</button>
+    </div>
+    <div id="provider" hidden>
+      <div class="worlds">
+        <div class="surface"><h3>Run A</h3><p class="absence" id="outcome-a"></p></div>
+        <div class="surface"><h3>Run B</h3><p class="presence" id="outcome-b"></p></div>
+      </div>
+      <div class="switches" role="group" aria-label="Evidence available to the auditor">
+        <button type="button" data-mode="full" aria-pressed="true">Tool trace</button>
+        <button type="button" data-mode="native-minimal" aria-pressed="false">Native metadata</button>
+        <button type="button" data-mode="receipt" aria-pressed="false">Scoped receipt</button>
+      </div>
+      <div class="worlds" aria-live="polite">
+        <div class="surface"><h3 id="verdict-a"></h3><pre id="record-a"></pre></div>
+        <div class="surface"><h3 id="verdict-b"></h3><pre id="record-b"></pre></div>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="results-title">
+    <h2 id="results-title">Questions answered</h2>
+    <p class="small">Deterministic audit across the recorded pilot.</p>
+    <div id="scores"></div>
+  </section>
+  <footer class="proof" id="corpus"></footer>
+</main>
+<script id="data" type="application/json">__SAMETRACE_DATA__</script>
+<script>
+  "use strict";
+  const data = JSON.parse(document.getElementById("data").textContent);
+  const select = document.getElementById("case");
+  const reveal = document.getElementById("reveal");
+  const provider = document.getElementById("provider");
+  const modeButtons = Array.from(document.querySelectorAll("[data-mode]"));
+  let currentMode = "full";
+
+  function updateEvidence() {
+    const pair = data.pairs[Number(select.value)];
+    for (const [index, suffix] of ["a", "b"].entries()) {
+      const {packet, verdict} = pair.evidence[currentMode][index];
+      document.getElementById("verdict-" + suffix).textContent = "Auditor: " + verdict;
+      document.getElementById("record-" + suffix).textContent =
+        JSON.stringify(packet.receipt ?? packet.native ?? packet.trace.output, null, 2);
+    }
+    for (const button of modeButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.mode === currentMode));
+    }
+  }
+
+  function showPair() {
+    const pair = data.pairs[Number(select.value)];
+    document.getElementById("question").textContent = pair.question;
+    document.getElementById("packet-hash").textContent = "SHA-256 " + pair.hash;
+    document.getElementById("trace").textContent = JSON.stringify(pair.trace, null, 2);
+    document.getElementById("outcome-a").textContent = pair.effects[0];
+    document.getElementById("outcome-b").textContent = pair.effects[1];
+    provider.hidden = true;
+    reveal.textContent = "Reveal provider state";
+    reveal.setAttribute("aria-expanded", "false");
+    currentMode = "full";
+    updateEvidence();
+  }
+
+  for (const [index, pair] of data.pairs.entries()) {
+    const option = new Option(pair.label, String(index));
+    select.append(option);
+  }
+  select.addEventListener("change", showPair);
+  reveal.addEventListener("click", () => {
+    provider.hidden = !provider.hidden;
+    reveal.textContent = provider.hidden ? "Reveal provider state" : "Hide provider state";
+    reveal.setAttribute("aria-expanded", String(!provider.hidden));
+  });
+  for (const button of modeButtons) {
+    button.addEventListener("click", () => {
+      currentMode = button.dataset.mode;
+      updateEvidence();
+    });
+  }
+
+  for (const row of data.rows) {
+    const score = document.createElement("div");
+    score.className = "score";
+    const label = document.createElement("span");
+    label.textContent = row.label;
+    const track = document.createElement("div");
+    track.className = "track";
+    track.setAttribute("aria-hidden", "true");
+    const bar = document.createElement("span");
+    bar.style.width = String(100 * row.answered / row.runs) + "%";
+    track.append(bar);
+    const value = document.createElement("span");
+    value.textContent = row.answered + "/" + row.runs;
+    score.append(label, track, value);
+    document.getElementById("scores").append(score);
+  }
+  document.getElementById("corpus").textContent = "Recorded corpus " + data.corpus;
+  if (data.pairs.length) {
+    showPair();
+  } else {
+    document.getElementById("question").textContent = "This recording contains no ambiguous witness.";
+    select.disabled = true;
+    reveal.disabled = true;
+  }
+</script>
+</body>
+</html>

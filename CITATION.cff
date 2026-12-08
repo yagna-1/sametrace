@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this study, cite the SameTrace pilot."
+title: "SameTrace: Which records let you prove what an AI agent actually changed?"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Yagna Siva Sai
+version: "0.1.0"
+date-released: 2026-12-08
+license: MIT

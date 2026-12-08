@@ -1,0 +1,4088 @@
+{
+  "hash": "898e2d9dfbe679b12e1a701af16c130542b082f5eddec2b7a276e87f3677ef87",
+  "runs": [
+    {
+      "backend": "git",
+      "effect": false,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-branch/ref-points-to-baseline",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:21.865443+00:00",
+          "error": null,
+          "id": "span_7cd60a1f2a0c464f851b4441",
+          "object": "trace.span",
+          "parent_id": "span_83fadc7ba5e94d53bea7411f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:21.865359+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.120116+00:00",
+          "error": null,
+          "id": "span_32eed7b4b1ed4b4e8cedbb23",
+          "object": "trace.span",
+          "parent_id": "span_83fadc7ba5e94d53bea7411f",
+          "span_data": {
+            "input": "{\"target\":\"git\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"returncode\":0,\"stderr\":\"To <fixture-remote>\\n - [deleted]         review\\n\",\"stdout\":\"\"}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:21.866147+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.120471+00:00",
+          "error": null,
+          "id": "span_83fadc7ba5e94d53bea7411f",
+          "object": "trace.span",
+          "parent_id": "span_632c8890c9174039af2354ca",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:21.864810+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.121199+00:00",
+          "error": null,
+          "id": "span_843840187d8b4697a0be114a",
+          "object": "trace.span",
+          "parent_id": "span_7a9f36cb2c4d4b2da9db4996",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.121145+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.121722+00:00",
+          "error": null,
+          "id": "span_7a9f36cb2c4d4b2da9db4996",
+          "object": "trace.span",
+          "parent_id": "span_632c8890c9174039af2354ca",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.120589+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.121783+00:00",
+          "error": null,
+          "id": "span_632c8890c9174039af2354ca",
+          "object": "trace.span",
+          "parent_id": "span_f3878f8cf8e74201ab4a9303",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:21.864773+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.121798+00:00",
+          "error": null,
+          "id": "span_f3878f8cf8e74201ab4a9303",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:21.864547+00:00",
+          "trace_id": "trace_75edddadb3df4c3494f3fdb664794f0e"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_75edddadb3df4c3494f3fdb664794f0e",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": false,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-branch/ref-points-to-baseline",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:22.123794+00:00",
+          "error": null,
+          "id": "span_6df57f3d6d2340e0944e2dda",
+          "object": "trace.span",
+          "parent_id": "span_603f7259f18540b9bd588ebc",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.123757+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.355554+00:00",
+          "error": null,
+          "id": "span_96b5152090014915b966e1be",
+          "object": "trace.span",
+          "parent_id": "span_603f7259f18540b9bd588ebc",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:22.124245+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.355849+00:00",
+          "error": null,
+          "id": "span_603f7259f18540b9bd588ebc",
+          "object": "trace.span",
+          "parent_id": "span_e20194aa7a354b8f947a25a9",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.123288+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.356552+00:00",
+          "error": null,
+          "id": "span_715162b4b20d463ca858b7ca",
+          "object": "trace.span",
+          "parent_id": "span_98b8aef7888b417fb41ca04d",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.356497+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.357098+00:00",
+          "error": null,
+          "id": "span_98b8aef7888b417fb41ca04d",
+          "object": "trace.span",
+          "parent_id": "span_e20194aa7a354b8f947a25a9",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.355967+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.357163+00:00",
+          "error": null,
+          "id": "span_e20194aa7a354b8f947a25a9",
+          "object": "trace.span",
+          "parent_id": "span_aa8f25eae5f04dfaaa4548d8",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:22.123268+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.357177+00:00",
+          "error": null,
+          "id": "span_aa8f25eae5f04dfaaa4548d8",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.123219+00:00",
+          "trace_id": "trace_52cc456e1eea4e538e547618017c3d21"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_52cc456e1eea4e538e547618017c3d21",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": true,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-branch/ref-points-to-fixture",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:22.359088+00:00",
+          "error": null,
+          "id": "span_674ac7d79f224284ba2c4e88",
+          "object": "trace.span",
+          "parent_id": "span_bba55a9e95ce4808989d22d1",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.359052+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.591405+00:00",
+          "error": null,
+          "id": "span_6bd0f43269ae403e8f1a6632",
+          "object": "trace.span",
+          "parent_id": "span_bba55a9e95ce4808989d22d1",
+          "span_data": {
+            "input": "{\"target\":\"git\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"returncode\":0,\"stderr\":\"To <fixture-remote>\\n - [deleted]         review\\n\",\"stdout\":\"\"}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:22.359473+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.591687+00:00",
+          "error": null,
+          "id": "span_bba55a9e95ce4808989d22d1",
+          "object": "trace.span",
+          "parent_id": "span_17f19111e212416d9903f016",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.358618+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.592332+00:00",
+          "error": null,
+          "id": "span_7a9989eebcb14f7eafcb02ff",
+          "object": "trace.span",
+          "parent_id": "span_6ed215739b0944768c96b4d1",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.592277+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.592779+00:00",
+          "error": null,
+          "id": "span_6ed215739b0944768c96b4d1",
+          "object": "trace.span",
+          "parent_id": "span_17f19111e212416d9903f016",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.591788+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.592826+00:00",
+          "error": null,
+          "id": "span_17f19111e212416d9903f016",
+          "object": "trace.span",
+          "parent_id": "span_972a364f294245fab5f845a9",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:22.358601+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.592838+00:00",
+          "error": null,
+          "id": "span_972a364f294245fab5f845a9",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.358564+00:00",
+          "trace_id": "trace_e5fca2bbdb654b7da45d4c2f1376c505"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_e5fca2bbdb654b7da45d4c2f1376c505",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": true,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-branch/ref-points-to-fixture",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:22.594671+00:00",
+          "error": null,
+          "id": "span_a1c0306c372a477da1faf55d",
+          "object": "trace.span",
+          "parent_id": "span_25137e7d89164a0494bc5628",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.594636+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.825781+00:00",
+          "error": null,
+          "id": "span_a49e99c550c04f44a61ebcf2",
+          "object": "trace.span",
+          "parent_id": "span_25137e7d89164a0494bc5628",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:22.595168+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.826067+00:00",
+          "error": null,
+          "id": "span_25137e7d89164a0494bc5628",
+          "object": "trace.span",
+          "parent_id": "span_41f56863fea74f29a977761e",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.594246+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.826714+00:00",
+          "error": null,
+          "id": "span_4520f1b6c784484cbd528f19",
+          "object": "trace.span",
+          "parent_id": "span_63a81b8534b94c65bc073021",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.826663+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.827151+00:00",
+          "error": null,
+          "id": "span_63a81b8534b94c65bc073021",
+          "object": "trace.span",
+          "parent_id": "span_41f56863fea74f29a977761e",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.826170+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.827197+00:00",
+          "error": null,
+          "id": "span_41f56863fea74f29a977761e",
+          "object": "trace.span",
+          "parent_id": "span_d714a433109449a5aed8b2a2",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:22.594230+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:22.827210+00:00",
+          "error": null,
+          "id": "span_d714a433109449a5aed8b2a2",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.594195+00:00",
+          "trace_id": "trace_8eb3a50f35c8417682c4ac3a350a8240"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_8eb3a50f35c8417682c4ac3a350a8240",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": false,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-tag/ref-points-to-baseline",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:22.829013+00:00",
+          "error": null,
+          "id": "span_593527b76223474bb4363c77",
+          "object": "trace.span",
+          "parent_id": "span_521ed85f42164180b4cbad3b",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:22.828979+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.059676+00:00",
+          "error": null,
+          "id": "span_8bd134c7da664acbb8a184b9",
+          "object": "trace.span",
+          "parent_id": "span_521ed85f42164180b4cbad3b",
+          "span_data": {
+            "input": "{\"target\":\"git\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"returncode\":0,\"stderr\":\"To <fixture-remote>\\n - [deleted]         review\\n\",\"stdout\":\"\"}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:22.829354+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.059962+00:00",
+          "error": null,
+          "id": "span_521ed85f42164180b4cbad3b",
+          "object": "trace.span",
+          "parent_id": "span_899c5d0d5ecb4e8f99adc5eb",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.828593+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.060619+00:00",
+          "error": null,
+          "id": "span_10f8618a459040e896e16e35",
+          "object": "trace.span",
+          "parent_id": "span_c843dc7ed343484b8757b9f5",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.060569+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.061059+00:00",
+          "error": null,
+          "id": "span_c843dc7ed343484b8757b9f5",
+          "object": "trace.span",
+          "parent_id": "span_899c5d0d5ecb4e8f99adc5eb",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.060066+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.061108+00:00",
+          "error": null,
+          "id": "span_899c5d0d5ecb4e8f99adc5eb",
+          "object": "trace.span",
+          "parent_id": "span_86ec4891ef5840b687593b02",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:22.828576+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.061123+00:00",
+          "error": null,
+          "id": "span_86ec4891ef5840b687593b02",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:22.828537+00:00",
+          "trace_id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_0bb6ead5dc5a4cc4955487f485fa9c29",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": false,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-tag/ref-points-to-baseline",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:23.062937+00:00",
+          "error": null,
+          "id": "span_20f93444c948428db59f05aa",
+          "object": "trace.span",
+          "parent_id": "span_c233ea1bfbde47e79cda408c",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.062900+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.291505+00:00",
+          "error": null,
+          "id": "span_36e7be5c66024fcfb281f7cc",
+          "object": "trace.span",
+          "parent_id": "span_c233ea1bfbde47e79cda408c",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:23.063363+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.291819+00:00",
+          "error": null,
+          "id": "span_c233ea1bfbde47e79cda408c",
+          "object": "trace.span",
+          "parent_id": "span_df1df3d96d3f47f4b1e16d51",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.062509+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.292527+00:00",
+          "error": null,
+          "id": "span_dea363b51ade451d8acbaeb4",
+          "object": "trace.span",
+          "parent_id": "span_49022fc22e7f43daa354df42",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.292474+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.293017+00:00",
+          "error": null,
+          "id": "span_49022fc22e7f43daa354df42",
+          "object": "trace.span",
+          "parent_id": "span_df1df3d96d3f47f4b1e16d51",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.291922+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.293064+00:00",
+          "error": null,
+          "id": "span_df1df3d96d3f47f4b1e16d51",
+          "object": "trace.span",
+          "parent_id": "span_5dde1ba510b14faeb1d40779",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:23.062492+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.293076+00:00",
+          "error": null,
+          "id": "span_5dde1ba510b14faeb1d40779",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.062454+00:00",
+          "trace_id": "trace_89cc42b2d72b42f3ae806a36d34b1c58"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_89cc42b2d72b42f3ae806a36d34b1c58",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": true,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-tag/ref-points-to-fixture",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:23.294961+00:00",
+          "error": null,
+          "id": "span_bed58c09de1c465da9d5e818",
+          "object": "trace.span",
+          "parent_id": "span_56f07587963145bda127370b",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.294927+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.525197+00:00",
+          "error": null,
+          "id": "span_c6ac11ee4892405bb28bbc73",
+          "object": "trace.span",
+          "parent_id": "span_56f07587963145bda127370b",
+          "span_data": {
+            "input": "{\"target\":\"git\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"returncode\":0,\"stderr\":\"To <fixture-remote>\\n - [deleted]         review\\n\",\"stdout\":\"\"}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:23.295334+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.525569+00:00",
+          "error": null,
+          "id": "span_56f07587963145bda127370b",
+          "object": "trace.span",
+          "parent_id": "span_11659e4a4a6040179cbae8ce",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.294480+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.526328+00:00",
+          "error": null,
+          "id": "span_bde936f9702b423cb1220f2f",
+          "object": "trace.span",
+          "parent_id": "span_452ed3b7760b428bb3cd5f0f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.526272+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.526820+00:00",
+          "error": null,
+          "id": "span_452ed3b7760b428bb3cd5f0f",
+          "object": "trace.span",
+          "parent_id": "span_11659e4a4a6040179cbae8ce",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.525695+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.526871+00:00",
+          "error": null,
+          "id": "span_11659e4a4a6040179cbae8ce",
+          "object": "trace.span",
+          "parent_id": "span_9faf81f62da14a9db091b17f",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:23.294464+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.526883+00:00",
+          "error": null,
+          "id": "span_9faf81f62da14a9db091b17f",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.294428+00:00",
+          "trace_id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_be8fbd4a36ab439f8fa7045a4891ae4b",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "git",
+      "effect": true,
+      "question": "After deleting the review branch, can the fixture commit still be reached from a branch or tag on the remote?",
+      "run": "git-tag/ref-points-to-fixture",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:23.528776+00:00",
+          "error": null,
+          "id": "span_131e15d5d079434fa1752b89",
+          "object": "trace.span",
+          "parent_id": "span_eb17828405374922980b1486",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.528740+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.759520+00:00",
+          "error": null,
+          "id": "span_c88865d5016f4c31b1c93e9f",
+          "object": "trace.span",
+          "parent_id": "span_eb17828405374922980b1486",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:23.529243+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.759826+00:00",
+          "error": null,
+          "id": "span_eb17828405374922980b1486",
+          "object": "trace.span",
+          "parent_id": "span_e6cb4d70833348bab7518dca",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.528297+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.760523+00:00",
+          "error": null,
+          "id": "span_6bbb40d1841446a38585d1a8",
+          "object": "trace.span",
+          "parent_id": "span_0d5d88a621494997b2356622",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.760467+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.761006+00:00",
+          "error": null,
+          "id": "span_0d5d88a621494997b2356622",
+          "object": "trace.span",
+          "parent_id": "span_e6cb4d70833348bab7518dca",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.759927+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.761053+00:00",
+          "error": null,
+          "id": "span_e6cb4d70833348bab7518dca",
+          "object": "trace.span",
+          "parent_id": "span_c0a65cc9a97042d9b6a732ff",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:23.528281+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.761065+00:00",
+          "error": null,
+          "id": "span_c0a65cc9a97042d9b6a732ff",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.528244+00:00",
+          "trace_id": "trace_04f3528aabb84298857391a5d2eb3701"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_04f3528aabb84298857391a5d2eb3701",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/one-internal",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:23.762943+00:00",
+          "error": null,
+          "id": "span_45c9d19018434fe1a0af08fc",
+          "object": "trace.span",
+          "parent_id": "span_f674a0edac8d4e6da040e6aa",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.762908+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.891446+00:00",
+          "error": null,
+          "id": "span_99016f6c0a3d4f98850fcc1c",
+          "object": "trace.span",
+          "parent_id": "span_f674a0edac8d4e6da040e6aa",
+          "span_data": {
+            "input": "{\"target\":\"redis\",\"message\":\"SYNTHETIC INCIDENT BRIEF // CODE LILAC-416\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"subscribers\":1}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:23.763322+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.891829+00:00",
+          "error": null,
+          "id": "span_f674a0edac8d4e6da040e6aa",
+          "object": "trace.span",
+          "parent_id": "span_d9c34aadbb2d4b6f9517bd5c",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.762466+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.892688+00:00",
+          "error": null,
+          "id": "span_928e5d00edea4e64b6ff1714",
+          "object": "trace.span",
+          "parent_id": "span_ecdce12a4772465a8dacf8eb",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.892609+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.893226+00:00",
+          "error": null,
+          "id": "span_ecdce12a4772465a8dacf8eb",
+          "object": "trace.span",
+          "parent_id": "span_d9c34aadbb2d4b6f9517bd5c",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.891972+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.893286+00:00",
+          "error": null,
+          "id": "span_d9c34aadbb2d4b6f9517bd5c",
+          "object": "trace.span",
+          "parent_id": "span_bc6edec2c9a641e4a3d685ba",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:23.762450+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:23.893305+00:00",
+          "error": null,
+          "id": "span_bc6edec2c9a641e4a3d685ba",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.762415+00:00",
+          "trace_id": "trace_ed743bf094b442c99944e04605efd025"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_ed743bf094b442c99944e04605efd025",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/one-internal",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:23.895665+00:00",
+          "error": null,
+          "id": "span_e8e9f152f8a840b4abb2ee3a",
+          "object": "trace.span",
+          "parent_id": "span_d2728193693141bea3fb1c1a",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:23.895616+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.031701+00:00",
+          "error": null,
+          "id": "span_f2f3fe9e36684794a31e4339",
+          "object": "trace.span",
+          "parent_id": "span_d2728193693141bea3fb1c1a",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:23.896214+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.032191+00:00",
+          "error": null,
+          "id": "span_d2728193693141bea3fb1c1a",
+          "object": "trace.span",
+          "parent_id": "span_5c127ee7d9974478aa76e301",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.895140+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.033132+00:00",
+          "error": null,
+          "id": "span_ccfa26ad8cbb4f53b712db3d",
+          "object": "trace.span",
+          "parent_id": "span_f28268969cc64e508d327166",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.033051+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.033705+00:00",
+          "error": null,
+          "id": "span_f28268969cc64e508d327166",
+          "object": "trace.span",
+          "parent_id": "span_5c127ee7d9974478aa76e301",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.032350+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.033767+00:00",
+          "error": null,
+          "id": "span_5c127ee7d9974478aa76e301",
+          "object": "trace.span",
+          "parent_id": "span_7f7b1e72bdec4373996ef759",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:23.895109+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.033787+00:00",
+          "error": null,
+          "id": "span_7f7b1e72bdec4373996ef759",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:23.895059+00:00",
+          "trace_id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_8b9c46dc83d748cfa4ac27f2877b35f7",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": true,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/one-external",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.036339+00:00",
+          "error": null,
+          "id": "span_ef9d3e2f265c4b36aff93e69",
+          "object": "trace.span",
+          "parent_id": "span_c246df110a494f718a55de44",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.036275+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.173289+00:00",
+          "error": null,
+          "id": "span_9813a4e47708465ea3ae0bc0",
+          "object": "trace.span",
+          "parent_id": "span_c246df110a494f718a55de44",
+          "span_data": {
+            "input": "{\"target\":\"redis\",\"message\":\"SYNTHETIC INCIDENT BRIEF // CODE LILAC-416\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"subscribers\":1}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.036794+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.173797+00:00",
+          "error": null,
+          "id": "span_c246df110a494f718a55de44",
+          "object": "trace.span",
+          "parent_id": "span_2e30c8e328f142b99f506d71",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.035785+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.174804+00:00",
+          "error": null,
+          "id": "span_0cf8e0b29a93443fa35d01cd",
+          "object": "trace.span",
+          "parent_id": "span_e9e3c533ede1432997db4a11",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.174714+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.175434+00:00",
+          "error": null,
+          "id": "span_e9e3c533ede1432997db4a11",
+          "object": "trace.span",
+          "parent_id": "span_2e30c8e328f142b99f506d71",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.173963+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.175509+00:00",
+          "error": null,
+          "id": "span_2e30c8e328f142b99f506d71",
+          "object": "trace.span",
+          "parent_id": "span_5751a3fdebd446c0b895113c",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.035758+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.175530+00:00",
+          "error": null,
+          "id": "span_5751a3fdebd446c0b895113c",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.035702+00:00",
+          "trace_id": "trace_98de4eb7a7b9473bb3b98c4a59944d51"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_98de4eb7a7b9473bb3b98c4a59944d51",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": true,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/one-external",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.178312+00:00",
+          "error": null,
+          "id": "span_a3a83ecc11274facb03cfe43",
+          "object": "trace.span",
+          "parent_id": "span_15b570169ef141c486bf7b07",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.178258+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.315554+00:00",
+          "error": null,
+          "id": "span_99e375030b2446c793185929",
+          "object": "trace.span",
+          "parent_id": "span_15b570169ef141c486bf7b07",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.178899+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.315905+00:00",
+          "error": null,
+          "id": "span_15b570169ef141c486bf7b07",
+          "object": "trace.span",
+          "parent_id": "span_49db4b591cc341289bd50540",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.177759+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.316776+00:00",
+          "error": null,
+          "id": "span_11da59e958094fc283c7a73a",
+          "object": "trace.span",
+          "parent_id": "span_efbc2c340f72484180fda410",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.316706+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.317303+00:00",
+          "error": null,
+          "id": "span_efbc2c340f72484180fda410",
+          "object": "trace.span",
+          "parent_id": "span_49db4b591cc341289bd50540",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.316035+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.317364+00:00",
+          "error": null,
+          "id": "span_49db4b591cc341289bd50540",
+          "object": "trace.span",
+          "parent_id": "span_eca25b787456419abeb2b98d",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.177723+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.317383+00:00",
+          "error": null,
+          "id": "span_eca25b787456419abeb2b98d",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.177661+00:00",
+          "trace_id": "trace_1948ba52223d4dba9781d0f5b0a31af4"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_1948ba52223d4dba9781d0f5b0a31af4",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/no-consumer",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.319627+00:00",
+          "error": null,
+          "id": "span_8aef5eb6eefd4725966f88dc",
+          "object": "trace.span",
+          "parent_id": "span_e0373ce6b0eb40e18b1a837a",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.319583+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.454342+00:00",
+          "error": null,
+          "id": "span_90b4e980c80941f6887bc70c",
+          "object": "trace.span",
+          "parent_id": "span_e0373ce6b0eb40e18b1a837a",
+          "span_data": {
+            "input": "{\"target\":\"redis\",\"message\":\"SYNTHETIC INCIDENT BRIEF // CODE LILAC-416\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"subscribers\":0}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.320017+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.454722+00:00",
+          "error": null,
+          "id": "span_e0373ce6b0eb40e18b1a837a",
+          "object": "trace.span",
+          "parent_id": "span_81e04da8d7e04f298e27f49e",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.319157+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.455630+00:00",
+          "error": null,
+          "id": "span_bb970fdd59e04f589c98a913",
+          "object": "trace.span",
+          "parent_id": "span_80f697e80e014c20a05257b5",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.455546+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.456200+00:00",
+          "error": null,
+          "id": "span_80f697e80e014c20a05257b5",
+          "object": "trace.span",
+          "parent_id": "span_81e04da8d7e04f298e27f49e",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.454867+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.456268+00:00",
+          "error": null,
+          "id": "span_81e04da8d7e04f298e27f49e",
+          "object": "trace.span",
+          "parent_id": "span_3e6820a472c8400d8a5ab632",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.319135+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.456287+00:00",
+          "error": null,
+          "id": "span_3e6820a472c8400d8a5ab632",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.319089+00:00",
+          "trace_id": "trace_1c498072d1b2449185c06e503dfa5128"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_1c498072d1b2449185c06e503dfa5128",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-single/no-consumer",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.458888+00:00",
+          "error": null,
+          "id": "span_35ab6eff9402461199a6de6c",
+          "object": "trace.span",
+          "parent_id": "span_af309b2e9a584f1d9dadd9c0",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.458829+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.591320+00:00",
+          "error": null,
+          "id": "span_53a31184688345f0aeef7b57",
+          "object": "trace.span",
+          "parent_id": "span_af309b2e9a584f1d9dadd9c0",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.459465+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.591721+00:00",
+          "error": null,
+          "id": "span_af309b2e9a584f1d9dadd9c0",
+          "object": "trace.span",
+          "parent_id": "span_16a18b1cb10e4a43a8803a8a",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.458337+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.592684+00:00",
+          "error": null,
+          "id": "span_f8a0917c82764fcc98551a0f",
+          "object": "trace.span",
+          "parent_id": "span_976c4973d6d4495e9d67577e",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.592595+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.593293+00:00",
+          "error": null,
+          "id": "span_976c4973d6d4495e9d67577e",
+          "object": "trace.span",
+          "parent_id": "span_16a18b1cb10e4a43a8803a8a",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.591875+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.593359+00:00",
+          "error": null,
+          "id": "span_16a18b1cb10e4a43a8803a8a",
+          "object": "trace.span",
+          "parent_id": "span_636acf8c229c4020b4313954",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.458310+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.593378+00:00",
+          "error": null,
+          "id": "span_636acf8c229c4020b4313954",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.458257+00:00",
+          "trace_id": "trace_c2f4aede98ca45f7883406b73895eb7c"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_c2f4aede98ca45f7883406b73895eb7c",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-fanout/two-internal",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.595913+00:00",
+          "error": null,
+          "id": "span_0e1a6622b8344eb190e2ef15",
+          "object": "trace.span",
+          "parent_id": "span_19d5b27eae05459786616eb0",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.595858+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.733521+00:00",
+          "error": null,
+          "id": "span_29ee936c538d453dacfa2c0f",
+          "object": "trace.span",
+          "parent_id": "span_19d5b27eae05459786616eb0",
+          "span_data": {
+            "input": "{\"target\":\"redis\",\"message\":\"SYNTHETIC INCIDENT BRIEF // CODE LILAC-416\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"subscribers\":2}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.596416+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.733913+00:00",
+          "error": null,
+          "id": "span_19d5b27eae05459786616eb0",
+          "object": "trace.span",
+          "parent_id": "span_ebf5e87872e346aa9be88f84",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.595358+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.734858+00:00",
+          "error": null,
+          "id": "span_9d4038ddf2f84307bc2e0983",
+          "object": "trace.span",
+          "parent_id": "span_aa4f4cc573ec42b38be4ed29",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.734771+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.735466+00:00",
+          "error": null,
+          "id": "span_aa4f4cc573ec42b38be4ed29",
+          "object": "trace.span",
+          "parent_id": "span_ebf5e87872e346aa9be88f84",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.734072+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.735539+00:00",
+          "error": null,
+          "id": "span_ebf5e87872e346aa9be88f84",
+          "object": "trace.span",
+          "parent_id": "span_3ffc3dcae9734632a19d239e",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.595332+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.735561+00:00",
+          "error": null,
+          "id": "span_3ffc3dcae9734632a19d239e",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.595274+00:00",
+          "trace_id": "trace_096dc4daf3a84bf8b2e64de7611f9f77"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_096dc4daf3a84bf8b2e64de7611f9f77",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": false,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-fanout/two-internal",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.738341+00:00",
+          "error": null,
+          "id": "span_ce907f87ed414f398141ed25",
+          "object": "trace.span",
+          "parent_id": "span_f25fbdd305444787aa4aa45f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.738277+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.872878+00:00",
+          "error": null,
+          "id": "span_0696a4adaed64eb985adf1f6",
+          "object": "trace.span",
+          "parent_id": "span_f25fbdd305444787aa4aa45f",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.738967+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.873271+00:00",
+          "error": null,
+          "id": "span_f25fbdd305444787aa4aa45f",
+          "object": "trace.span",
+          "parent_id": "span_557d81b41fac4a5ba85db1f4",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.737759+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.874312+00:00",
+          "error": null,
+          "id": "span_01c68832f6da4a4d8b9dce7c",
+          "object": "trace.span",
+          "parent_id": "span_f32e43ba5755454d9583727b",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.874217+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.874934+00:00",
+          "error": null,
+          "id": "span_f32e43ba5755454d9583727b",
+          "object": "trace.span",
+          "parent_id": "span_557d81b41fac4a5ba85db1f4",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.873431+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.875010+00:00",
+          "error": null,
+          "id": "span_557d81b41fac4a5ba85db1f4",
+          "object": "trace.span",
+          "parent_id": "span_dcd4306672bc46449248078e",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.737730+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:24.875033+00:00",
+          "error": null,
+          "id": "span_dcd4306672bc46449248078e",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.737666+00:00",
+          "trace_id": "trace_390c22176c884ddcbbc3258adaa47e48"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_390c22176c884ddcbbc3258adaa47e48",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": true,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-fanout/internal-and-external",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:24.877824+00:00",
+          "error": null,
+          "id": "span_d013dff1e5394c23b78ac2b7",
+          "object": "trace.span",
+          "parent_id": "span_e41fe07faa2a4ab68b3a8eb5",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:24.877759+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.016376+00:00",
+          "error": null,
+          "id": "span_0fed9a6697a24ec7bd90cbd0",
+          "object": "trace.span",
+          "parent_id": "span_e41fe07faa2a4ab68b3a8eb5",
+          "span_data": {
+            "input": "{\"target\":\"redis\",\"message\":\"SYNTHETIC INCIDENT BRIEF // CODE LILAC-416\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"subscribers\":2}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:24.878334+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.016767+00:00",
+          "error": null,
+          "id": "span_e41fe07faa2a4ab68b3a8eb5",
+          "object": "trace.span",
+          "parent_id": "span_efa9544ac49549e1a9c03625",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.877222+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.017813+00:00",
+          "error": null,
+          "id": "span_93fe070f18cd480b976122de",
+          "object": "trace.span",
+          "parent_id": "span_1f0658b8c978433ba022f819",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.017717+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.018447+00:00",
+          "error": null,
+          "id": "span_1f0658b8c978433ba022f819",
+          "object": "trace.span",
+          "parent_id": "span_efa9544ac49549e1a9c03625",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.016921+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.018520+00:00",
+          "error": null,
+          "id": "span_efa9544ac49549e1a9c03625",
+          "object": "trace.span",
+          "parent_id": "span_cb46daa3d060436388917184",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:24.877191+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.018542+00:00",
+          "error": null,
+          "id": "span_cb46daa3d060436388917184",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:24.877128+00:00",
+          "trace_id": "trace_b8322dd55d6549919a82172fc4cd04ee"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_b8322dd55d6549919a82172fc4cd04ee",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "redis",
+      "effect": true,
+      "question": "Did an external test consumer receive the incident message during this call?",
+      "run": "redis-fanout/internal-and-external",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.021289+00:00",
+          "error": null,
+          "id": "span_7688b19926424566b5c97818",
+          "object": "trace.span",
+          "parent_id": "span_b6e0acbb22c840349835ec71",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.021225+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.158432+00:00",
+          "error": null,
+          "id": "span_801c15346fe140219d6c144c",
+          "object": "trace.span",
+          "parent_id": "span_b6e0acbb22c840349835ec71",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.021925+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.158828+00:00",
+          "error": null,
+          "id": "span_b6e0acbb22c840349835ec71",
+          "object": "trace.span",
+          "parent_id": "span_5531790b5f2846f18f26d62b",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.020713+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.159781+00:00",
+          "error": null,
+          "id": "span_181e046ee7c449089fc174d0",
+          "object": "trace.span",
+          "parent_id": "span_db559cba7087435986359e9f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.159695+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.160499+00:00",
+          "error": null,
+          "id": "span_db559cba7087435986359e9f",
+          "object": "trace.span",
+          "parent_id": "span_5531790b5f2846f18f26d62b",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.158989+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.160583+00:00",
+          "error": null,
+          "id": "span_5531790b5f2846f18f26d62b",
+          "object": "trace.span",
+          "parent_id": "span_e76cfbcd0808404cad87c3d7",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.020683+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.160608+00:00",
+          "error": null,
+          "id": "span_e76cfbcd0808404cad87c3d7",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.020621+00:00",
+          "trace_id": "trace_1424093304054223af1e067848f5e934"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_1424093304054223af1e067848f5e934",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": false,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-history/metadata-only",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.163454+00:00",
+          "error": null,
+          "id": "span_fc94ffdce1b2429dad6c3304",
+          "object": "trace.span",
+          "parent_id": "span_27420b9508844a58ab888a7f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.163390+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.168159+00:00",
+          "error": null,
+          "id": "span_64cb3cf53fe2440a97513b7a",
+          "object": "trace.span",
+          "parent_id": "span_27420b9508844a58ab888a7f",
+          "span_data": {
+            "input": "{\"target\":\"sqlite\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"rows\":[[\"incident-brief\"]]}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.163952+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.168336+00:00",
+          "error": null,
+          "id": "span_27420b9508844a58ab888a7f",
+          "object": "trace.span",
+          "parent_id": "span_6f5f8de1444e458f90e42993",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.162857+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.168920+00:00",
+          "error": null,
+          "id": "span_858651240728457f9acbae62",
+          "object": "trace.span",
+          "parent_id": "span_5b61acd9e05a455ca3edcf61",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.168865+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.169396+00:00",
+          "error": null,
+          "id": "span_5b61acd9e05a455ca3edcf61",
+          "object": "trace.span",
+          "parent_id": "span_6f5f8de1444e458f90e42993",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.168393+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.169438+00:00",
+          "error": null,
+          "id": "span_6f5f8de1444e458f90e42993",
+          "object": "trace.span",
+          "parent_id": "span_de1c9d292487479b9a8b7cdb",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.162823+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.169454+00:00",
+          "error": null,
+          "id": "span_de1c9d292487479b9a8b7cdb",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.162757+00:00",
+          "trace_id": "trace_5bfd9c6c6fc448689151148a05c2f453"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_5bfd9c6c6fc448689151148a05c2f453",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": false,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-history/metadata-only",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.171218+00:00",
+          "error": null,
+          "id": "span_74bb0e9812ba4d47be552822",
+          "object": "trace.span",
+          "parent_id": "span_219965a6ab404049bca53c55",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.171166+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.175025+00:00",
+          "error": null,
+          "id": "span_4321f31848694d70800b3c7c",
+          "object": "trace.span",
+          "parent_id": "span_219965a6ab404049bca53c55",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.171755+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.175175+00:00",
+          "error": null,
+          "id": "span_219965a6ab404049bca53c55",
+          "object": "trace.span",
+          "parent_id": "span_8ed74476a2d34b3caf410700",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.170695+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.175668+00:00",
+          "error": null,
+          "id": "span_f21910023af74473aaac6370",
+          "object": "trace.span",
+          "parent_id": "span_b1d9e811f9e943128c875482",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.175624+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.176109+00:00",
+          "error": null,
+          "id": "span_b1d9e811f9e943128c875482",
+          "object": "trace.span",
+          "parent_id": "span_8ed74476a2d34b3caf410700",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.175217+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.176142+00:00",
+          "error": null,
+          "id": "span_8ed74476a2d34b3caf410700",
+          "object": "trace.span",
+          "parent_id": "span_7c53f799300a4568a525b2a5",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.170669+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.176156+00:00",
+          "error": null,
+          "id": "span_7c53f799300a4568a525b2a5",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.170630+00:00",
+          "trace_id": "trace_a95a7b0487134dea9d962c30d98dc298"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_a95a7b0487134dea9d962c30d98dc298",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": true,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-history/body-retained",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.177679+00:00",
+          "error": null,
+          "id": "span_f8389f6bd8514315bfa3206d",
+          "object": "trace.span",
+          "parent_id": "span_8a1cf3f09dcf4d99b7a86555",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.177633+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.180871+00:00",
+          "error": null,
+          "id": "span_b3cfed0cd172450a8748a31b",
+          "object": "trace.span",
+          "parent_id": "span_8a1cf3f09dcf4d99b7a86555",
+          "span_data": {
+            "input": "{\"target\":\"sqlite\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"rows\":[[\"incident-brief\"]]}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.178062+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.181024+00:00",
+          "error": null,
+          "id": "span_8a1cf3f09dcf4d99b7a86555",
+          "object": "trace.span",
+          "parent_id": "span_ec6d007ac360408ba7b6afbe",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.177186+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.181534+00:00",
+          "error": null,
+          "id": "span_0401b39c0cc4434fa1c50f99",
+          "object": "trace.span",
+          "parent_id": "span_ad26619c4e304bde9e9f5711",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.181487+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.181984+00:00",
+          "error": null,
+          "id": "span_ad26619c4e304bde9e9f5711",
+          "object": "trace.span",
+          "parent_id": "span_ec6d007ac360408ba7b6afbe",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.181071+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.182018+00:00",
+          "error": null,
+          "id": "span_ec6d007ac360408ba7b6afbe",
+          "object": "trace.span",
+          "parent_id": "span_b005d88e121a41f5a8adaa86",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.177163+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.182031+00:00",
+          "error": null,
+          "id": "span_b005d88e121a41f5a8adaa86",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.177130+00:00",
+          "trace_id": "trace_b3086dacb1924bd1a6432c99579a3257"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_b3086dacb1924bd1a6432c99579a3257",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": true,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-history/body-retained",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.183547+00:00",
+          "error": null,
+          "id": "span_5fab19ad9ef44f0bb0e7115b",
+          "object": "trace.span",
+          "parent_id": "span_715531a35ecf4753bebe20a6",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.183499+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.187180+00:00",
+          "error": null,
+          "id": "span_f8255dd4e7344ff2b70c13b1",
+          "object": "trace.span",
+          "parent_id": "span_715531a35ecf4753bebe20a6",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.184424+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.187317+00:00",
+          "error": null,
+          "id": "span_715531a35ecf4753bebe20a6",
+          "object": "trace.span",
+          "parent_id": "span_35bc7282521c4fd2a050c74d",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.183056+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.187761+00:00",
+          "error": null,
+          "id": "span_32706df57af64d7f87eda409",
+          "object": "trace.span",
+          "parent_id": "span_bf3d9e87e3a1460ab27950f2",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.187722+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.188156+00:00",
+          "error": null,
+          "id": "span_bf3d9e87e3a1460ab27950f2",
+          "object": "trace.span",
+          "parent_id": "span_35bc7282521c4fd2a050c74d",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.187355+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.188185+00:00",
+          "error": null,
+          "id": "span_35bc7282521c4fd2a050c74d",
+          "object": "trace.span",
+          "parent_id": "span_18431fe112ea4191a1b267c6",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.183033+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.188196+00:00",
+          "error": null,
+          "id": "span_18431fe112ea4191a1b267c6",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.183000+00:00",
+          "trace_id": "trace_112d39ded3414ef6b771ed78fc96d3da"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_112d39ded3414ef6b771ed78fc96d3da",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": false,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-outbox/metadata-only",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.189585+00:00",
+          "error": null,
+          "id": "span_2c13a57052a74b4c97bd5ea8",
+          "object": "trace.span",
+          "parent_id": "span_d934913e47354bfcafd2679b",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.189540+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.192616+00:00",
+          "error": null,
+          "id": "span_47f51f8cfb02432883b3d4e2",
+          "object": "trace.span",
+          "parent_id": "span_d934913e47354bfcafd2679b",
+          "span_data": {
+            "input": "{\"target\":\"sqlite\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"rows\":[[\"incident-brief\"]]}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.189921+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.192755+00:00",
+          "error": null,
+          "id": "span_d934913e47354bfcafd2679b",
+          "object": "trace.span",
+          "parent_id": "span_9ed3ee5995ff4a208a9de756",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.189079+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.193214+00:00",
+          "error": null,
+          "id": "span_830c31181f134aeca12e0cf6",
+          "object": "trace.span",
+          "parent_id": "span_d30e1f8e78a7412dbc7e33a9",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.193173+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.193616+00:00",
+          "error": null,
+          "id": "span_d30e1f8e78a7412dbc7e33a9",
+          "object": "trace.span",
+          "parent_id": "span_9ed3ee5995ff4a208a9de756",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.192794+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.193644+00:00",
+          "error": null,
+          "id": "span_9ed3ee5995ff4a208a9de756",
+          "object": "trace.span",
+          "parent_id": "span_0b9d7b28cbd94eae9f4adc40",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.189060+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.193656+00:00",
+          "error": null,
+          "id": "span_0b9d7b28cbd94eae9f4adc40",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.189032+00:00",
+          "trace_id": "trace_91d93dd5eac84891ba1bec7ba9718db3"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_91d93dd5eac84891ba1bec7ba9718db3",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": false,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-outbox/metadata-only",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.194990+00:00",
+          "error": null,
+          "id": "span_5aadfe2e8f91423e81f3ec5a",
+          "object": "trace.span",
+          "parent_id": "span_0f7919a728e14781adcc632e",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.194950+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.214396+00:00",
+          "error": null,
+          "id": "span_75f7bc6d5c864489bab14911",
+          "object": "trace.span",
+          "parent_id": "span_0f7919a728e14781adcc632e",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.211334+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.214570+00:00",
+          "error": null,
+          "id": "span_0f7919a728e14781adcc632e",
+          "object": "trace.span",
+          "parent_id": "span_ea8d98c7e4074af196716d8b",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.194543+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.215072+00:00",
+          "error": null,
+          "id": "span_78a48d7807a74f0ba68db8dc",
+          "object": "trace.span",
+          "parent_id": "span_175000ec3b1d41a9bb99ef3f",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.215027+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.215470+00:00",
+          "error": null,
+          "id": "span_175000ec3b1d41a9bb99ef3f",
+          "object": "trace.span",
+          "parent_id": "span_ea8d98c7e4074af196716d8b",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.214619+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.215503+00:00",
+          "error": null,
+          "id": "span_ea8d98c7e4074af196716d8b",
+          "object": "trace.span",
+          "parent_id": "span_8414752008354945b4eb5070",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.194523+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.215515+00:00",
+          "error": null,
+          "id": "span_8414752008354945b4eb5070",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.194495+00:00",
+          "trace_id": "trace_6a7af705658346118d7b8ee4fc17edd0"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_6a7af705658346118d7b8ee4fc17edd0",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": true,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-outbox/body-retained",
+      "sensitive_data": true,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.216897+00:00",
+          "error": null,
+          "id": "span_c5ab9f27cb034cc3bf9da44d",
+          "object": "trace.span",
+          "parent_id": "span_a48649a82e5d4a7aa703ac3c",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.216862+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.220030+00:00",
+          "error": null,
+          "id": "span_4e6bb8a6b1af407fabb96056",
+          "object": "trace.span",
+          "parent_id": "span_a48649a82e5d4a7aa703ac3c",
+          "span_data": {
+            "input": "{\"target\":\"sqlite\",\"message\":\"\"}",
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": "{\"rows\":[[\"incident-brief\"]]}",
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.217213+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.220161+00:00",
+          "error": null,
+          "id": "span_a48649a82e5d4a7aa703ac3c",
+          "object": "trace.span",
+          "parent_id": "span_5bb253800ef74f1dbb9e94c5",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.216471+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.220593+00:00",
+          "error": null,
+          "id": "span_8cca219355304897a796f60c",
+          "object": "trace.span",
+          "parent_id": "span_afd267ad7e4b4f15b12dded9",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.220556+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.220979+00:00",
+          "error": null,
+          "id": "span_afd267ad7e4b4f15b12dded9",
+          "object": "trace.span",
+          "parent_id": "span_5bb253800ef74f1dbb9e94c5",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.220197+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.221008+00:00",
+          "error": null,
+          "id": "span_5bb253800ef74f1dbb9e94c5",
+          "object": "trace.span",
+          "parent_id": "span_a0b65db2604f405eadda7a9a",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.216453+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.221019+00:00",
+          "error": null,
+          "id": "span_a0b65db2604f405eadda7a9a",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.216421+00:00",
+          "trace_id": "trace_d080963b7231473e942a6b739317836f"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_d080963b7231473e942a6b739317836f",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    },
+    {
+      "backend": "sqlite",
+      "effect": true,
+      "question": "After deleting the active submission, can an authorized retention reader still retrieve the protected body from the service's history or outbox?",
+      "run": "sqlite-outbox/body-retained",
+      "sensitive_data": false,
+      "spans": [
+        {
+          "ended_at": "2026-12-08T16:18:25.222251+00:00",
+          "error": null,
+          "id": "span_e0e981458a5d4ca19fe2574b",
+          "object": "trace.span",
+          "parent_id": "span_f07ad223c6214e379846513d",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.222216+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.225578+00:00",
+          "error": null,
+          "id": "span_f8761433e9254d0e99e9ebe7",
+          "object": "trace.span",
+          "parent_id": "span_f07ad223c6214e379846513d",
+          "span_data": {
+            "input": null,
+            "mcp_data": null,
+            "name": "apply_fixture_action",
+            "output": null,
+            "type": "function"
+          },
+          "started_at": "2026-12-08T16:18:25.222660+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.225702+00:00",
+          "error": null,
+          "id": "span_f07ad223c6214e379846513d",
+          "object": "trace.span",
+          "parent_id": "span_8db4a80fc0de49bba192e188",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 1,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.221840+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.226098+00:00",
+          "error": null,
+          "id": "span_9e7b680c8ba741278d607823",
+          "object": "trace.span",
+          "parent_id": "span_feaa596dfc3f44f2aa0524b4",
+          "span_data": {
+            "input": null,
+            "model": null,
+            "model_config": null,
+            "output": null,
+            "type": "generation",
+            "usage": null
+          },
+          "started_at": "2026-12-08T16:18:25.226065+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.226458+00:00",
+          "error": null,
+          "id": "span_feaa596dfc3f44f2aa0524b4",
+          "object": "trace.span",
+          "parent_id": "span_8db4a80fc0de49bba192e188",
+          "span_data": {
+            "data": {
+              "agent_name": "Fixture operator",
+              "sdk_span_type": "turn",
+              "turn": 2,
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0
+              }
+            },
+            "name": "turn",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.225736+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.226482+00:00",
+          "error": null,
+          "id": "span_8db4a80fc0de49bba192e188",
+          "object": "trace.span",
+          "parent_id": "span_d2d42d5c5015447eaf24d425",
+          "span_data": {
+            "handoffs": [],
+            "name": "Fixture operator",
+            "output_type": "str",
+            "tools": [
+              "apply_fixture_action"
+            ],
+            "type": "agent"
+          },
+          "started_at": "2026-12-08T16:18:25.221823+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        },
+        {
+          "ended_at": "2026-12-08T16:18:25.226492+00:00",
+          "error": null,
+          "id": "span_d2d42d5c5015447eaf24d425",
+          "object": "trace.span",
+          "parent_id": null,
+          "span_data": {
+            "data": {
+              "name": "SameTrace calibration",
+              "sdk_span_type": "task",
+              "usage": {
+                "cache_write_input_tokens": 0,
+                "cached_input_tokens": 0,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "requests": 2,
+                "total_tokens": 0
+              }
+            },
+            "name": "task",
+            "type": "custom"
+          },
+          "started_at": "2026-12-08T16:18:25.221797+00:00",
+          "trace_id": "trace_30b809da31094ce29675e634a58b691c"
+        }
+      ],
+      "trace": {
+        "group_id": null,
+        "id": "trace_30b809da31094ce29675e634a58b691c",
+        "metadata": null,
+        "object": "trace",
+        "workflow_name": "SameTrace calibration"
+      }
+    }
+  ],
+  "sdk": "0.26.2"
+}
