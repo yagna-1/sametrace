@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import select
+import socket
 import sqlite3
 import subprocess
 import tempfile
@@ -39,6 +40,12 @@ def operation(tool, subject, arguments, output):
         "arguments": arguments,
         "output": output,
     }
+
+
+def unused_loopback_port():
+    with socket.socket() as listener:
+        listener.bind(("127.0.0.1", 0))
+        return listener.getsockname()[1]
 
 
 def git_run(root: Path, family: Family, variant: str):
@@ -108,12 +115,12 @@ def git_run(root: Path, family: Family, variant: str):
 
 
 @contextmanager
-def redis_service(root: Path):
+def redis_service(root: Path, port=0):
     address = root / "redis.sock"
     with (root / "redis.log").open("w+") as log:
         server = subprocess.Popen(
             [
-                "redis-server", "--port", "0", "--unixsocket", str(address),
+                "redis-server", "--bind", "127.0.0.1", "--port", str(port), "--unixsocket", str(address),
                 "--unixsocketperm", "700", "--save", "", "--appendonly", "no",
                 "--dir", str(root),
             ],

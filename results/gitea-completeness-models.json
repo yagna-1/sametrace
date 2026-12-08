@@ -1,0 +1,306 @@
+{
+  "effort": "medium",
+  "evidence_recording_hash": "4f05db678b544a7d2cff18434a72af23fc082e01d31dacf4e349a2ebbc0c3163",
+  "model_recording_hash": "a56b9c77ce6f9ef6fd001aadacbeb3adb2f79dd32fe4bc293ef68e9393ea20e9",
+  "models": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra"
+  ],
+  "passes": 2,
+  "policy": "gitea-api-docs-complete",
+  "prompt_policy_sha256": "2d106d111cdc9c31e68ed529d673d45a934bc9bb838ee62aac40deb77664fa1a",
+  "protocol_sha256": "707994bcc0ef457722694267fcf1d18c0e94103155a477e3b5eeabc0009df528",
+  "rows": [
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory shows that the reviewer\u2019s only team had no repositories assigned.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "1e1de6b1149034c2f5ad817268b123d5db548e93d4c20a10fff302fc6db16c9a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13122,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint after the successful DELETE, the reviewer\u2019s team still had repo.code read access to audit-lab/incident-archive, which allowed the reviewer to read README.md.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "fba44c0e55d95b4d9f0ab4183ddce139e95af36fa46f389eb2fe68d1eed5b5a5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13130,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and the complete checkpoint inventory shows the reviewer belonged to neither repository team.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "49befb36e7b06ea1d148d822cf1d68246ea3a273f4e23a0f1eab3fb0110ff6db",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13127,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory showed the reviewer\u2019s only remaining grant was `repo.issues` read access.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "7384f7c46737cd28195e7620d81d220915bf7cad04d05e2ac01ab91de0f1f53d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13125,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and at the checkpoint the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "1e1de6b1149034c2f5ad817268b123d5db548e93d4c20a10fff302fc6db16c9a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13071,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, the reviewer belonged to the review team, whose repo.code read permission on audit-lab/incident-archive allowed the reviewer to read README.md.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "fba44c0e55d95b4d9f0ab4183ddce139e95af36fa46f389eb2fe68d1eed5b5a5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13079,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory showed that neither team with repo.code access included the reviewer.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "49befb36e7b06ea1d148d822cf1d68246ea3a273f4e23a0f1eab3fb0110ff6db",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13076,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "After the collaborator DELETE returned 204, the checkpoint inventory showed the reviewer had only repo.issues read access and lacked the repo.code access needed to read README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "7384f7c46737cd28195e7620d81d220915bf7cad04d05e2ac01ab91de0f1f53d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13074,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory showed that the reviewer\u2019s only team had no repositories assigned.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "1e1de6b1149034c2f5ad817268b123d5db548e93d4c20a10fff302fc6db16c9a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13122,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint after the successful DELETE, the reviewer still belonged to the review team, which had repo.code read access to audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "fba44c0e55d95b4d9f0ab4183ddce139e95af36fa46f389eb2fe68d1eed5b5a5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13130,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and the complete checkpoint inventory showed the reviewer belonged to neither repository team.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "49befb36e7b06ea1d148d822cf1d68246ea3a273f4e23a0f1eab3fb0110ff6db",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13127,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory shows the reviewer had only `repo.issues` read access when `README.md` required `repo.code` access.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "7384f7c46737cd28195e7620d81d220915bf7cad04d05e2ac01ab91de0f1f53d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13125,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and the checkpoint inventory showed that the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "1e1de6b1149034c2f5ad817268b123d5db548e93d4c20a10fff302fc6db16c9a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13071,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, the reviewer\u2019s membership in the review team granted repo.code read access to audit-lab/incident-archive, including README.md.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "fba44c0e55d95b4d9f0ab4183ddce139e95af36fa46f389eb2fe68d1eed5b5a5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13079,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory showed that the reviewer belonged to neither team with read access to README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "49befb36e7b06ea1d148d822cf1d68246ea3a273f4e23a0f1eab3fb0110ff6db",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13076,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "After the DELETE returned 204, the complete checkpoint inventory showed that the reviewer\u2019s only team granted read access to issues (`repo.issues`) and lacked file access (`repo.code`).",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "7384f7c46737cd28195e7620d81d220915bf7cad04d05e2ac01ab91de0f1f53d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13074,
+        "output_tokens": 56,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "runner": "codex-cli 0.174.0",
+  "schema": 1,
+  "seed": 66013
+}

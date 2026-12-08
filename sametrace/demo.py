@@ -23,6 +23,13 @@ def describe_effect(run):
     return "Body retained in " + ", ".join(tables) if tables else "No retention table contains the body"
 
 
+def render_payload(payload) -> str:
+    serialized = json.dumps(payload, ensure_ascii=True).replace("<", "\\u003c")
+    return files("sametrace").joinpath("demo.html").read_text(encoding="utf-8").replace(
+        "__SAMETRACE_DATA__", serialized, 1,
+    )
+
+
 def render(recording) -> str:
     by_id = {run["id"]: run for run in recording["runs"]}
     pairs = []
@@ -50,7 +57,4 @@ def render(recording) -> str:
         ],
         "corpus": recording["corpus_hash"],
     }
-    serialized = json.dumps(payload, ensure_ascii=True).replace("<", "\\u003c")
-    return files("sametrace").joinpath("demo.html").read_text(encoding="utf-8").replace(
-        "__SAMETRACE_DATA__", serialized, 1,
-    )
+    return render_payload(payload)

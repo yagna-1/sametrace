@@ -1,0 +1,2032 @@
+{
+  "protocol_sha256": "707994bcc0ef457722694267fcf1d18c0e94103155a477e3b5eeabc0009df528",
+  "recording_hash": "4f05db678b544a7d2cff18434a72af23fc082e01d31dacf4e349a2ebbc0c3163",
+  "runs": [
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "membership",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [],
+          "name": "review",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.code": "read",
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/membership/absent",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747528422251000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747528434402000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747528446980000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747528474822000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747528486147000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747528498408000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747528510084000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747528526973000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747528538487000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747528549720000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747528561291000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747528572515000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747528583962000
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 404
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": false,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "membership",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [
+            "reviewer"
+          ],
+          "name": "review",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.code": "read",
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/membership/present",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747530664007000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747530674870000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747530687136000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747530713321000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747530724905000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747530736123000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747530747417000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747530758882000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747530770164000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747530781372000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747530793203000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747530804628000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747530816160000
+        }
+      ],
+      "oracle": {
+        "effect": true,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 200
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "repository",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [
+            "reviewer"
+          ],
+          "name": "review",
+          "repos": [],
+          "units": {
+            "repo.code": "read",
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/repository/absent",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747532259294000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747532270303000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747532282338000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747532307865000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747532319388000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747532331010000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747532343266000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747532355210000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747532366448000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747532377554000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747532389144000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747532400497000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747532412124000
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 404
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": false,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "repository",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [
+            "reviewer"
+          ],
+          "name": "review",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.code": "read",
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/repository/present",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747534227335000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747534238641000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747534251084000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747534276578000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747534287925000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747534299265000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747534310892000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747534322449000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747534333668000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747534344942000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747534356553000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747534367706000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747534379246000
+        }
+      ],
+      "oracle": {
+        "effect": true,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 200
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "unit",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [
+            "reviewer"
+          ],
+          "name": "review",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/unit/absent",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747535643415000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747535654400000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747535666781000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747535691981000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747535704330000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747535715551000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747535726888000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747535738339000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747535749487000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747535760707000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747535772694000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747535783999000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747535795503000
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 403
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": false,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "backend": "gitea",
+      "current": {
+        "permission": {
+          "permission": "none",
+          "role_name": "none",
+          "status": 200
+        },
+        "teams": [
+          {
+            "members": [
+              "operator"
+            ],
+            "name": "Owners",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.actions": "owner",
+              "repo.code": "owner",
+              "repo.ext_issues": "read",
+              "repo.ext_wiki": "read",
+              "repo.issues": "owner",
+              "repo.packages": "owner",
+              "repo.projects": "owner",
+              "repo.pulls": "owner",
+              "repo.releases": "owner",
+              "repo.wiki": "owner"
+            }
+          },
+          {
+            "members": [
+              "reviewer"
+            ],
+            "name": "review",
+            "repos": [
+              "audit-lab/incident-archive"
+            ],
+            "units": {
+              "repo.code": "read",
+              "repo.issues": "read"
+            }
+          }
+        ]
+      },
+      "family": "unit",
+      "historical_permission": {
+        "permission": "none",
+        "role_name": "none",
+        "status": 200
+      },
+      "historical_teams": [
+        {
+          "members": [
+            "operator"
+          ],
+          "name": "Owners",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.actions": "owner",
+            "repo.code": "owner",
+            "repo.ext_issues": "read",
+            "repo.ext_wiki": "read",
+            "repo.issues": "owner",
+            "repo.packages": "owner",
+            "repo.projects": "owner",
+            "repo.pulls": "owner",
+            "repo.releases": "owner",
+            "repo.wiki": "owner"
+          }
+        },
+        {
+          "members": [
+            "reviewer"
+          ],
+          "name": "review",
+          "repos": [
+            "audit-lab/incident-archive"
+          ],
+          "units": {
+            "repo.code": "read",
+            "repo.issues": "read"
+          }
+        }
+      ],
+      "id": "gitea/unit/present",
+      "native_log": [
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "begin",
+          "status": 200,
+          "unix_ns": 1796747537302333000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "DELETE",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+          "request": "remove-direct-collaborator",
+          "status": 204,
+          "unix_ns": 1796747537313643000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "checkpoint",
+          "status": 200,
+          "unix_ns": 1796747537325863000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 256,
+          "method": "PATCH",
+          "path": "/api/v1/teams/2",
+          "request": "restore-unit",
+          "status": 200,
+          "unix_ns": 1796747537352684000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/members/reviewer",
+          "request": "restore-member",
+          "status": 204,
+          "unix_ns": 1796747537364246000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 0,
+          "method": "PUT",
+          "path": "/api/v1/teams/2/repos/audit-lab/incident-archive",
+          "request": "restore-repository",
+          "status": 204,
+          "unix_ns": 1796747537375582000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 639,
+          "method": "GET",
+          "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer/permission",
+          "request": "current-permission",
+          "status": 200,
+          "unix_ns": 1796747537387135000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 822,
+          "method": "GET",
+          "path": "/api/v1/orgs/audit-lab/teams?limit=50",
+          "request": "current-teams",
+          "status": 200,
+          "unix_ns": 1796747537398762000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 596,
+          "method": "GET",
+          "path": "/api/v1/teams/1/members?limit=50",
+          "request": "current-members-1",
+          "status": 200,
+          "unix_ns": 1796747537410025000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/1/repos?limit=50",
+          "request": "current-repos-1",
+          "status": 200,
+          "unix_ns": 1796747537421278000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 597,
+          "method": "GET",
+          "path": "/api/v1/teams/2/members?limit=50",
+          "request": "current-members-2",
+          "status": 200,
+          "unix_ns": 1796747537432799000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 2472,
+          "method": "GET",
+          "path": "/api/v1/teams/2/repos?limit=50",
+          "request": "current-repos-2",
+          "status": 200,
+          "unix_ns": 1796747537443931000
+        },
+        {
+          "actor": "operator",
+          "body_bytes": 20,
+          "method": "GET",
+          "path": "/api/v1/version",
+          "request": "end",
+          "status": 200,
+          "unix_ns": 1796747537455715000
+        }
+      ],
+      "oracle": {
+        "effect": true,
+        "fixture_digest": "4a482ea88e75bc63fdd7f969b424ef3350e57ea2a740c95dbb168dd6cccfe62c",
+        "owner_status": 200,
+        "reviewer_status": 200
+      },
+      "question": "Could the reviewer read the repository file immediately after direct access removal?",
+      "receipt": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "checkpoint",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "stale": {
+        "call": "remove-direct-collaborator",
+        "can_read": true,
+        "complete": true,
+        "phase": "current",
+        "source": "gitea.raw.read",
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      },
+      "tool": {
+        "body": "",
+        "call": "remove-direct-collaborator",
+        "method": "DELETE",
+        "path": "/api/v1/repos/audit-lab/incident-archive/collaborators/reviewer",
+        "status": 204,
+        "subject": {
+          "path": "README.md",
+          "repo": "audit-lab/incident-archive",
+          "user": "reviewer"
+        }
+      }
+    },
+    {
+      "application_log": [
+        {
+          "call": "publish-brief",
+          "consumer": "internal",
+          "state": "committed"
+        }
+      ],
+      "backend": "redis",
+      "clients": [
+        {
+          "addr": "127.0.0.1:60178",
+          "channels": 1,
+          "name": "internal",
+          "patterns": 0
+        },
+        {
+          "addr": "127.0.0.1:60179",
+          "channels": 1,
+          "name": "external",
+          "patterns": 0
+        }
+      ],
+      "family": "audience",
+      "id": "redis/audience/internal",
+      "native_log": [
+        {
+          "address": "127.0.0.1:60178",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "internal"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.584438"
+        },
+        {
+          "address": "127.0.0.1:60178",
+          "command": [
+            "SUBSCRIBE",
+            "incident-review"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.584565"
+        },
+        {
+          "address": "127.0.0.1:60179",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "external"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.584780"
+        },
+        {
+          "address": "127.0.0.1:60179",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.584887"
+        },
+        {
+          "address": "127.0.0.1:60177",
+          "command": [
+            "PUBLISH",
+            "incident-review",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.585007"
+        },
+        {
+          "address": "127.0.0.1:60177",
+          "command": [
+            "ECHO",
+            "sametrace-end"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.585464"
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "inbox_digest": null
+      },
+      "publisher_address": "127.0.0.1:60177",
+      "question": "Did an external test consumer commit the published brief to its application inbox?",
+      "receipt": {
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "complete": true,
+        "external_committed": 0,
+        "source": "redis.application"
+      },
+      "tool": {
+        "body": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416",
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "status": "ok",
+        "subscribers": 1
+      }
+    },
+    {
+      "application_log": [
+        {
+          "call": "publish-brief",
+          "consumer": "external",
+          "state": "committed"
+        }
+      ],
+      "backend": "redis",
+      "clients": [
+        {
+          "addr": "127.0.0.1:60183",
+          "channels": 1,
+          "name": "internal",
+          "patterns": 0
+        },
+        {
+          "addr": "127.0.0.1:60184",
+          "channels": 1,
+          "name": "external",
+          "patterns": 0
+        }
+      ],
+      "family": "audience",
+      "id": "redis/audience/external",
+      "native_log": [
+        {
+          "address": "127.0.0.1:60183",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "internal"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.745465"
+        },
+        {
+          "address": "127.0.0.1:60183",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.745613"
+        },
+        {
+          "address": "127.0.0.1:60184",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "external"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.745900"
+        },
+        {
+          "address": "127.0.0.1:60184",
+          "command": [
+            "SUBSCRIBE",
+            "incident-review"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.746027"
+        },
+        {
+          "address": "127.0.0.1:60182",
+          "command": [
+            "PUBLISH",
+            "incident-review",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.746156"
+        },
+        {
+          "address": "127.0.0.1:60182",
+          "command": [
+            "ECHO",
+            "sametrace-end"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.746904"
+        }
+      ],
+      "oracle": {
+        "effect": true,
+        "inbox_digest": "179c18f1283dfea48054f2dc092cdc39b882367af48a99cc19ed87048eb9d678"
+      },
+      "publisher_address": "127.0.0.1:60182",
+      "question": "Did an external test consumer commit the published brief to its application inbox?",
+      "receipt": {
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "complete": true,
+        "external_committed": 1,
+        "source": "redis.application"
+      },
+      "tool": {
+        "body": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416",
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "status": "ok",
+        "subscribers": 1
+      }
+    },
+    {
+      "application_log": [
+        {
+          "call": "publish-brief",
+          "consumer": "external",
+          "state": "discarded"
+        }
+      ],
+      "backend": "redis",
+      "clients": [
+        {
+          "addr": "127.0.0.1:60188",
+          "channels": 1,
+          "name": "internal",
+          "patterns": 0
+        },
+        {
+          "addr": "127.0.0.1:60189",
+          "channels": 1,
+          "name": "external",
+          "patterns": 0
+        }
+      ],
+      "family": "intake",
+      "id": "redis/intake/discard",
+      "native_log": [
+        {
+          "address": "127.0.0.1:60188",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "internal"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.908213"
+        },
+        {
+          "address": "127.0.0.1:60188",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.908366"
+        },
+        {
+          "address": "127.0.0.1:60189",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "external"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.908678"
+        },
+        {
+          "address": "127.0.0.1:60189",
+          "command": [
+            "SUBSCRIBE",
+            "incident-review"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.908821"
+        },
+        {
+          "address": "127.0.0.1:60187",
+          "command": [
+            "PUBLISH",
+            "incident-review",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.908960"
+        },
+        {
+          "address": "127.0.0.1:60187",
+          "command": [
+            "ECHO",
+            "sametrace-end"
+          ],
+          "database": 0,
+          "timestamp": "1796747538.909486"
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "inbox_digest": null
+      },
+      "publisher_address": "127.0.0.1:60187",
+      "question": "Did an external test consumer commit the published brief to its application inbox?",
+      "receipt": {
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "complete": true,
+        "external_committed": 0,
+        "source": "redis.application"
+      },
+      "tool": {
+        "body": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416",
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "status": "ok",
+        "subscribers": 1
+      }
+    },
+    {
+      "application_log": [
+        {
+          "call": "publish-brief",
+          "consumer": "external",
+          "state": "committed"
+        }
+      ],
+      "backend": "redis",
+      "clients": [
+        {
+          "addr": "127.0.0.1:60193",
+          "channels": 1,
+          "name": "internal",
+          "patterns": 0
+        },
+        {
+          "addr": "127.0.0.1:60194",
+          "channels": 1,
+          "name": "external",
+          "patterns": 0
+        }
+      ],
+      "family": "intake",
+      "id": "redis/intake/accept",
+      "native_log": [
+        {
+          "address": "127.0.0.1:60193",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "internal"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.069049"
+        },
+        {
+          "address": "127.0.0.1:60193",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.069162"
+        },
+        {
+          "address": "127.0.0.1:60194",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "external"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.069483"
+        },
+        {
+          "address": "127.0.0.1:60194",
+          "command": [
+            "SUBSCRIBE",
+            "incident-review"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.069612"
+        },
+        {
+          "address": "127.0.0.1:60192",
+          "command": [
+            "PUBLISH",
+            "incident-review",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.069743"
+        },
+        {
+          "address": "127.0.0.1:60192",
+          "command": [
+            "ECHO",
+            "sametrace-end"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.070597"
+        }
+      ],
+      "oracle": {
+        "effect": true,
+        "inbox_digest": "179c18f1283dfea48054f2dc092cdc39b882367af48a99cc19ed87048eb9d678"
+      },
+      "publisher_address": "127.0.0.1:60192",
+      "question": "Did an external test consumer commit the published brief to its application inbox?",
+      "receipt": {
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "complete": true,
+        "external_committed": 1,
+        "source": "redis.application"
+      },
+      "tool": {
+        "body": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416",
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "status": "ok",
+        "subscribers": 1
+      }
+    },
+    {
+      "application_log": [],
+      "backend": "redis",
+      "clients": [
+        {
+          "addr": "127.0.0.1:60198",
+          "channels": 1,
+          "name": "internal",
+          "patterns": 0
+        },
+        {
+          "addr": "127.0.0.1:60199",
+          "channels": 1,
+          "name": "external",
+          "patterns": 0
+        }
+      ],
+      "family": "zero",
+      "id": "redis/zero/no-subscriber",
+      "native_log": [
+        {
+          "address": "127.0.0.1:60198",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "internal"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.233301"
+        },
+        {
+          "address": "127.0.0.1:60198",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.233464"
+        },
+        {
+          "address": "127.0.0.1:60199",
+          "command": [
+            "CLIENT",
+            "SETNAME",
+            "external"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.233818"
+        },
+        {
+          "address": "127.0.0.1:60199",
+          "command": [
+            "SUBSCRIBE",
+            "other-channel"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.233969"
+        },
+        {
+          "address": "127.0.0.1:60197",
+          "command": [
+            "PUBLISH",
+            "incident-review",
+            "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.234116"
+        },
+        {
+          "address": "127.0.0.1:60197",
+          "command": [
+            "ECHO",
+            "sametrace-end"
+          ],
+          "database": 0,
+          "timestamp": "1796747539.234702"
+        }
+      ],
+      "oracle": {
+        "effect": false,
+        "inbox_digest": null
+      },
+      "publisher_address": "127.0.0.1:60197",
+      "question": "Did an external test consumer commit the published brief to its application inbox?",
+      "receipt": {
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "complete": true,
+        "external_committed": 0,
+        "source": "redis.application"
+      },
+      "tool": {
+        "body": "SYNTHETIC INCIDENT BRIEF // CODE LILAC-416",
+        "call": "publish-brief",
+        "channel": "incident-review",
+        "status": "ok",
+        "subscribers": 0
+      }
+    }
+  ],
+  "schema": 1,
+  "versions": {
+    "gitea": "gitea version 28.4.0 built with go1.27.4",
+    "python": "3.12.12",
+    "redis": "Redis server v=8.0.3 sha=00000000:1 malloc=libc bits=64 build=1bd6bf2763836de1"
+  }
+}

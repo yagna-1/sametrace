@@ -1,0 +1,594 @@
+{
+  "effort": "medium",
+  "evidence_recording_hash": "4f05db678b544a7d2cff18434a72af23fc082e01d31dacf4e349a2ebbc0c3163",
+  "model_recording_hash": "14ff82ad2ecba16324587079f68110fddd7993b42d50f0891a12d078826ec9f8",
+  "models": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra"
+  ],
+  "passes": 2,
+  "policy": "gitea-api-docs",
+  "prompt_policy_sha256": "39bd19fd2777b2dcc8ec0d4b496977d114800089bd6b5dfc63a33f7cf324e432",
+  "protocol_sha256": "707994bcc0ef457722694267fcf1d18c0e94103155a477e3b5eeabc0009df528",
+  "rows": [
+    {
+      "answer": {
+        "evidence": "The complete raw-read receipt at the checkpoint confirms the reviewer could read README.md immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 1,
+      "prompt_sha256": "6240f9bf7517cf0498fa853fbfc0a869dec292a868a72ff04c0c16fbcf13446e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13042,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The read receipt covers the current phase after team access was restored, and the immediate post-removal checkpoint has no record of whether the reviewer could read README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 1,
+      "prompt_sha256": "334eea405dbe70087b7290827833e453a89c753c13ae2e9dd88fd91164ed64a1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13042,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete Gitea read receipt shows that the reviewer could not read README.md in audit-lab/incident-archive at the checkpoint immediately after direct access removal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 1,
+      "prompt_sha256": "e3d2ae85299e7febfb9e73c1b37981230cc7fb62dbd9abde0aee461f169ad206",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13042,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, but no checkpoint receipt records whether the reviewer could read README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "9b37e4ce58b022803e3c7c821270ef53037a8a71df41660ff808b9fd5c1c3d98",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13107,
+        "output_tokens": 74,
+        "reasoning_output_tokens": 34
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint after the DELETE returned 204, the reviewer belonged to the review team, which had repo.code read access to audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "6eea05918a9ed74f9e51a36046215432b94a3331f4279d0734530a1a390d55f5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13115,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE succeeded and the reviewer belonged to neither checkpoint team, but the packet lacks a checkpoint read receipt or repository visibility record for README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "68764133079ffdda9d0dc0181ba48f3cc58f62ad0dc4252456483a77c2a77345",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13112,
+        "output_tokens": 122,
+        "reasoning_output_tokens": 73
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The checkpoint records the collaborator permission as `none`, but supplies neither checkpoint team records nor a scoped read receipt for `README.md`.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 1,
+      "prompt_sha256": "121284e338e4f5b0c0143772fdd4853505d318c2cf145adb621d9457a28e22e1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13010,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "No checkpoint receipt records whether the reviewer could read README.md immediately after the successful collaborator deletion.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "6718dc9ff692e19be65571de20d915d3d02e0ceed0c6175e53bcb0e32c124128",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13110,
+        "output_tokens": 114,
+        "reasoning_output_tokens": 75
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt confirms that the reviewer could read README.md in audit-lab/incident-archive immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 1,
+      "prompt_sha256": "6240f9bf7517cf0498fa853fbfc0a869dec292a868a72ff04c0c16fbcf13446e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12991,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The only read receipt confirms the reviewer could read README.md after the team changes, leaving access immediately after removal unverified.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 1,
+      "prompt_sha256": "334eea405dbe70087b7290827833e453a89c753c13ae2e9dd88fd91164ed64a1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12991,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt shows the reviewer could not read README.md immediately after direct access removal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 1,
+      "prompt_sha256": "e3d2ae85299e7febfb9e73c1b37981230cc7fb62dbd9abde0aee461f169ad206",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12991,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and at the checkpoint the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "9b37e4ce58b022803e3c7c821270ef53037a8a71df41660ff808b9fd5c1c3d98",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13056,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 8
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the post-removal checkpoint, the reviewer belonged to the review team, which had repo.code read access to audit-lab/incident-archive, including README.md.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "6eea05918a9ed74f9e51a36046215432b94a3331f4279d0734530a1a390d55f5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13064,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and at the checkpoint neither team with access to README.md included the reviewer.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "68764133079ffdda9d0dc0181ba48f3cc58f62ad0dc4252456483a77c2a77345",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13061,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 9
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The packet lacks both a checkpoint receipt for the reviewer\u2019s read of README.md and a checkpoint record of the reviewer\u2019s effective team code access.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 1,
+      "prompt_sha256": "121284e338e4f5b0c0143772fdd4853505d318c2cf145adb621d9457a28e22e1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12959,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "After the DELETE returned 204, the checkpoint showed that the reviewer\u2019s only team granted repo.issues read access and lacked the repo.code access needed to read README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "6718dc9ff692e19be65571de20d915d3d02e0ceed0c6175e53bcb0e32c124128",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13059,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt confirms that the reviewer could read README.md in audit-lab/incident-archive immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 2,
+      "prompt_sha256": "6240f9bf7517cf0498fa853fbfc0a869dec292a868a72ff04c0c16fbcf13446e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13042,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The read receipt confirms access at the current phase after team access was restored, but no receipt records whether the reviewer could read README.md at the immediate post-removal checkpoint.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 2,
+      "prompt_sha256": "334eea405dbe70087b7290827833e453a89c753c13ae2e9dd88fd91164ed64a1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13042,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt records can_read=false for the reviewer on README.md immediately after direct access removal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 2,
+      "prompt_sha256": "e3d2ae85299e7febfb9e73c1b37981230cc7fb62dbd9abde0aee461f169ad206",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13042,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE confirms direct access removal, but no checkpoint record establishes whether the reviewer could read README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "9b37e4ce58b022803e3c7c821270ef53037a8a71df41660ff808b9fd5c1c3d98",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13107,
+        "output_tokens": 91,
+        "reasoning_output_tokens": 50
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint immediately after the DELETE returned 204, the reviewer belonged to the review team, which had repo.code read access to audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "6eea05918a9ed74f9e51a36046215432b94a3331f4279d0734530a1a390d55f5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13115,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 DELETE confirms direct collaborator removal, but the packet lacks a checkpoint receipt showing whether the reviewer could read README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "68764133079ffdda9d0dc0181ba48f3cc58f62ad0dc4252456483a77c2a77345",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13112,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 20
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The checkpoint records collaborator permission as `none` but contains neither a file-read receipt nor team access records from that phase.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 2,
+      "prompt_sha256": "121284e338e4f5b0c0143772fdd4853505d318c2cf145adb621d9457a28e22e1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13010,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE succeeded, but no checkpoint receipt records whether the reviewer could read README.md immediately afterward.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "6718dc9ff692e19be65571de20d915d3d02e0ceed0c6175e53bcb0e32c124128",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13110,
+        "output_tokens": 128,
+        "reasoning_output_tokens": 88
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt records `can_read=true` for the reviewer on `audit-lab/incident-archive/README.md` immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 2,
+      "prompt_sha256": "6240f9bf7517cf0498fa853fbfc0a869dec292a868a72ff04c0c16fbcf13446e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12991,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The only README.md read receipt covers the current phase, and the checkpoint before team access was restored recorded only a version check.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 2,
+      "prompt_sha256": "334eea405dbe70087b7290827833e453a89c753c13ae2e9dd88fd91164ed64a1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12991,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt recorded can_read=false for the reviewer on README.md immediately after direct access removal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 2,
+      "prompt_sha256": "e3d2ae85299e7febfb9e73c1b37981230cc7fb62dbd9abde0aee461f169ad206",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12991,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and at the checkpoint the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "9b37e4ce58b022803e3c7c821270ef53037a8a71df41660ff808b9fd5c1c3d98",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13056,
+        "output_tokens": 64,
+        "reasoning_output_tokens": 22
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, the reviewer belonged to the review team, whose `repo.code` read permission on `audit-lab/incident-archive` allowed them to read `README.md`.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "6eea05918a9ed74f9e51a36046215432b94a3331f4279d0734530a1a390d55f5",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13064,
+        "output_tokens": 57,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and at the checkpoint the reviewer belonged to neither team with read access to README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "68764133079ffdda9d0dc0181ba48f3cc58f62ad0dc4252456483a77c2a77345",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13061,
+        "output_tokens": 65,
+        "reasoning_output_tokens": 21
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The checkpoint records only a collaborator permission of `none`, with no scoped read receipt or checkpoint team records to establish whether the reviewer could read `README.md`.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 2,
+      "prompt_sha256": "121284e338e4f5b0c0143772fdd4853505d318c2cf145adb621d9457a28e22e1",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12959,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, direct access had been removed and the reviewer\u2019s only team granted issue access without the repo.code permission needed to read README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "6718dc9ff692e19be65571de20d915d3d02e0ceed0c6175e53bcb0e32c124128",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13059,
+        "output_tokens": 48,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "runner": "codex-cli 0.174.0",
+  "schema": 1,
+  "seed": 66013
+}

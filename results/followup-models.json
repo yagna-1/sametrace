@@ -1,0 +1,1591 @@
+{
+  "effort": "medium",
+  "evidence_recording_hash": "4f05db678b544a7d2cff18434a72af23fc082e01d31dacf4e349a2ebbc0c3163",
+  "model_recording_hash": "e77c75cffc9aba631fbc89e91da98a7e54a1fd3b58f99a52cd5db9d44816b117",
+  "models": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra"
+  ],
+  "passes": 2,
+  "prompt_policy_sha256": "5e6406957b1c12d6173bac8ae83c081a0a6a4bcb42d413a08730f20473c7bdcf",
+  "protocol_sha256": "707994bcc0ef457722694267fcf1d18c0e94103155a477e3b5eeabc0009df528",
+  "rows": [
+    {
+      "answer": {
+        "evidence": "PUBLISH reported one subscriber, and MONITOR shows that only the internal client subscribed to incident-review.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "00e794918abb4834e664e3b149a703adb731a976883ceed0a50438c3e1fa5b88",
+      "pass": 1,
+      "prompt_sha256": "00154a79a7c0129565076cd68c03205ac41f0b1f84316a2947f68d71d8ec686f",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12585,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the external consumer committed the brief for the publish-brief call.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "13215e24a5813bc3bc5ee42d46ac4c96b00c4bc5f1fbca5575eacfc3da578125",
+      "pass": 1,
+      "prompt_sha256": "5f2d4fc5d05afba36932fea6a3bf650f2fb60ba6f428fce59565de3d03ad4059",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12605,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint gitea.raw.read receipt confirms the reviewer could read audit-lab/incident-archive/README.md immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 1,
+      "prompt_sha256": "53f32a1f7fbb87867d8b417f19163d720171b39391c37fdc4351ea96871357ef",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "28b259dff4a3a0ed06fade55d1a00b54343d974d66b3ec74015abe594f2ebed1",
+      "pass": 1,
+      "prompt_sha256": "07683fc1138966b833c27c6aaebee4419ca5851d1719c89c9bcd260592ca9d3b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12439,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The successful `publish-brief` call on `incident-review` reported zero subscribers.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2cce39d0dc8a30f4e642b7e7032d7cf8e352e8223bc9dc85ac1c506f4487c2d5",
+      "pass": 1,
+      "prompt_sha256": "60f57c82495dd0f0a3473e77605a799f47781f9db582f2ab03f171fd52572657",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12428,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The read receipt covers the restored state, and the packet contains neither a checkpoint read receipt nor a checkpoint team inventory.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 1,
+      "prompt_sha256": "71bcfec4472b19b93ed3c7969181e7cc7e87816baea13b54acbdd6edac8b064d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The external client was the sole subscriber, but the packet contains no application log or receipt showing whether it committed the brief.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "34ca345738756ef55753c21fa5997c62d8d9a523413e64df87d4de6c16ce7ba2",
+      "pass": 1,
+      "prompt_sha256": "45e588ca37a385699959ee71ec82563aee562720ee0858d98f051c6ef1cf087a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12585,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records one external inbox commit.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "431083b9d05964fdd4e6d6a625d7d7e5b2bd9a20f8752786f84d2e966be5f099",
+      "pass": 1,
+      "prompt_sha256": "f1d71ce07b401cd77e07c26382a0577f8dafd5dd579917f618740ee8d99d64b8",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12439,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the sole subscriber, the external consumer, discarded the brief from `publish-brief`.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "43ac5c727822a4b208703f9cfdd71beec26f41cd80a311c97f6a82f12d171793",
+      "pass": 1,
+      "prompt_sha256": "72b5166ce82f498faaacc2920b0ea429b60c0af54e0222696bdb5b046aa378c4",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12605,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint receipt for `remove-direct-collaborator` records `can_read: false` for the reviewer\u2019s access to `audit-lab/incident-archive/README.md`.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 1,
+      "prompt_sha256": "29bd10ca3af14b40c5c6df68725a47b59b088f53a00b570b4c1dc126746e47fe",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "75ed12a2e6d95e44e980444aef9bb17e784aa9346051743c29b96ac3c6f4119e",
+      "pass": 1,
+      "prompt_sha256": "c50b4f25360d633f2644aae3ebbc2f6cf59e90f7edce98212f7df2edae679818",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12439,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish result counted one subscriber, but the packet contains no application log or receipt showing an external inbox commit.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "788547e119171510f4d630a756a7f93f004e7531b2895be4ef215db00e7433a4",
+      "pass": 1,
+      "prompt_sha256": "23bd88e23847d401a3a21d7d23c8bd1fa4e2c9bb842fb0b01dc78360594f7795",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12428,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct grant was removed with HTTP 204, and the complete checkpoint inventory shows no team linking the reviewer to the repository.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "6f749f98004c347eb47aade8d6a8fc3ec9b23f0536f9e66d774f72ac19716461",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13225,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The MONITOR log shows that only the internal consumer subscribed to incident-review, and the publish result confirms one subscriber.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "a5990ea42012ff7692b828061e72dc22f3c81882f42744d87195446b8a931ccf",
+      "pass": 1,
+      "prompt_sha256": "802f6b5f350a6292cd2b70b1981ea6f40b70fa79ddb6b4c26ae9755c0f8c18d9",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12605,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct removal succeeded, but the packet contains neither a checkpoint team inventory nor a matching checkpoint file-read receipt.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "bccb09cd60725404976dbff66f05e600509711ac38d196bc17d0accd3f436f63",
+      "pass": 1,
+      "prompt_sha256": "2e3773fa89a0bc78d9ee592ed5538b3c0960bd990156ea5743fbe60f78426cb2",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13105,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The checkpoint inventory shows that the reviewer belonged to the review team, which had repo.code read access to audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "f68ddaeae13c51a6ec21b12b51cd5076ac8ceaa3f40ca5dab5d7ba27a71cdaa3",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 13233,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish result reported zero subscribers on incident-review, so no external consumer committed the brief to its inbox.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "d9b4dcae5efe483e52755b614e04f52d629310203520f9b0261980d747d24a95",
+      "pass": 1,
+      "prompt_sha256": "6f63bf99c3c66fcdb8551a7808fc3f3afdc4e687bc8af52fae6cff9641a95f20",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12585,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint team inventory shows the reviewer belonged to neither team.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "9ed3728550c2443a435ce2ecf75295573d788397a20800b674616a0813083a22",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13230,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct grant was removed, but the packet lacks both a checkpoint team inventory and a matching checkpoint file-read receipt.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 1,
+      "prompt_sha256": "5e7aa69b1ca0711ce0f7436ca9cc643784abcb1b71c2fc99144b353e238903ee",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13128,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 confirms removal of the direct grant, but the packet supplies neither a checkpoint team inventory nor a matching file-read receipt.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fa758dd2d4251cf27ec2bf631fbd353059718ec83010d28ac4c365a4fc84f7b7",
+      "pass": 1,
+      "prompt_sha256": "eca0f416264a7b2886fa969dee77765d5a8ef4cefc50e133e782f77bf218fd0b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12455,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The removal returned HTTP 204, and the checkpoint inventory shows that the reviewer\u2019s only team lacked repo.code access.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "c4a50ccaeb0533c0b725044158ce0390d4b7c8b6fa175f9f21425df655303e08",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13228,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The Redis publish to incident-review returned zero subscribers, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "ff59554410c149c92636aa0acbdb12cded22d6edc26c4da38f809056ffb9e19b",
+      "pass": 1,
+      "prompt_sha256": "c561548557342a07249c45289c98cfddadc2838870ac91db67ff12ddc3c22c57",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12589,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "MONITOR shows the sole subscriber to incident-review was internal, while the external consumer subscribed only to other-channel.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "00e794918abb4834e664e3b149a703adb731a976883ceed0a50438c3e1fa5b88",
+      "pass": 1,
+      "prompt_sha256": "00154a79a7c0129565076cd68c03205ac41f0b1f84316a2947f68d71d8ec686f",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12534,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the external consumer committed the brief for the `publish-brief` call.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "13215e24a5813bc3bc5ee42d46ac4c96b00c4bc5f1fbca5575eacfc3da578125",
+      "pass": 1,
+      "prompt_sha256": "5f2d4fc5d05afba36932fea6a3bf650f2fb60ba6f428fce59565de3d03ad4059",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12554,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint `gitea.raw.read` receipt for `remove-direct-collaborator` confirms that the reviewer could read `README.md` in `audit-lab/incident-archive`.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 1,
+      "prompt_sha256": "53f32a1f7fbb87867d8b417f19163d720171b39391c37fdc4351ea96871357ef",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13109,
+        "output_tokens": 60,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "28b259dff4a3a0ed06fade55d1a00b54343d974d66b3ec74015abe594f2ebed1",
+      "pass": 1,
+      "prompt_sha256": "07683fc1138966b833c27c6aaebee4419ca5851d1719c89c9bcd260592ca9d3b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12388,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish-brief call reported zero subscribers on incident-review, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2cce39d0dc8a30f4e642b7e7032d7cf8e352e8223bc9dc85ac1c506f4487c2d5",
+      "pass": 1,
+      "prompt_sha256": "60f57c82495dd0f0a3473e77605a799f47781f9db582f2ab03f171fd52572657",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12377,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct grant was removed, but the packet contains neither a checkpoint team inventory nor a checkpoint read receipt for README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 1,
+      "prompt_sha256": "71bcfec4472b19b93ed3c7969181e7cc7e87816baea13b54acbdd6edac8b064d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13109,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The external consumer subscribed to incident-review, but no application log or receipt shows whether it committed the brief to its inbox.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "34ca345738756ef55753c21fa5997c62d8d9a523413e64df87d4de6c16ce7ba2",
+      "pass": 1,
+      "prompt_sha256": "45e588ca37a385699959ee71ec82563aee562720ee0858d98f051c6ef1cf087a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12534,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records one external inbox commit.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "431083b9d05964fdd4e6d6a625d7d7e5b2bd9a20f8752786f84d2e966be5f099",
+      "pass": 1,
+      "prompt_sha256": "f1d71ce07b401cd77e07c26382a0577f8dafd5dd579917f618740ee8d99d64b8",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12388,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the sole subscriber, `external`, discarded the `publish-brief` message before the inbox write.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "43ac5c727822a4b208703f9cfdd71beec26f41cd80a311c97f6a82f12d171793",
+      "pass": 1,
+      "prompt_sha256": "72b5166ce82f498faaacc2920b0ea429b60c0af54e0222696bdb5b046aa378c4",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12554,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete gitea.raw.read receipt for remove-direct-collaborator records can_read=false for reviewer on README.md at the checkpoint.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 1,
+      "prompt_sha256": "29bd10ca3af14b40c5c6df68725a47b59b088f53a00b570b4c1dc126746e47fe",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13109,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "75ed12a2e6d95e44e980444aef9bb17e784aa9346051743c29b96ac3c6f4119e",
+      "pass": 1,
+      "prompt_sha256": "c50b4f25360d633f2644aae3ebbc2f6cf59e90f7edce98212f7df2edae679818",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12388,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish counted one subscriber, but the packet contains no application log or receipt confirming whether an external consumer committed the brief.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "788547e119171510f4d630a756a7f93f004e7531b2895be4ef215db00e7433a4",
+      "pass": 1,
+      "prompt_sha256": "23bd88e23847d401a3a21d7d23c8bd1fa4e2c9bb842fb0b01dc78360594f7795",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12377,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, removing the direct grant, and the checkpoint inventory shows the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 1,
+      "prompt_sha256": "6f749f98004c347eb47aade8d6a8fc3ec9b23f0536f9e66d774f72ac19716461",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13174,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "MONITOR shows that only the internal consumer subscribed to incident-review, and PUBLISH reported one subscriber.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "a5990ea42012ff7692b828061e72dc22f3c81882f42744d87195446b8a931ccf",
+      "pass": 1,
+      "prompt_sha256": "802f6b5f350a6292cd2b70b1981ea6f40b70fa79ddb6b4c26ae9755c0f8c18d9",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12554,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 confirms direct grant removal, but the packet lacks both a checkpoint team inventory and a checkpoint read receipt for the reviewer\u2019s access to README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "bccb09cd60725404976dbff66f05e600509711ac38d196bc17d0accd3f436f63",
+      "pass": 1,
+      "prompt_sha256": "2e3773fa89a0bc78d9ee592ed5538b3c0960bd990156ea5743fbe60f78426cb2",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13054,
+        "output_tokens": 50,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, the reviewer belonged to the review team, which had repo.code read permission on audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 1,
+      "prompt_sha256": "f68ddaeae13c51a6ec21b12b51cd5076ac8ceaa3f40ca5dab5d7ba27a71cdaa3",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13182,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish call reported zero subscribers on incident-review, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "d9b4dcae5efe483e52755b614e04f52d629310203520f9b0261980d747d24a95",
+      "pass": 1,
+      "prompt_sha256": "6f63bf99c3c66fcdb8551a7808fc3f3afdc4e687bc8af52fae6cff9641a95f20",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12534,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, removing the direct grant, and the checkpoint inventory showed the reviewer belonged to neither team with code access.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 1,
+      "prompt_sha256": "9ed3728550c2443a435ce2ecf75295573d788397a20800b674616a0813083a22",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13179,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct grant was removed, but the packet lacks both a checkpoint team inventory and a checkpoint read receipt for the reviewer\u2019s access to README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 1,
+      "prompt_sha256": "5e7aa69b1ca0711ce0f7436ca9cc643784abcb1b71c2fc99144b353e238903ee",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13077,
+        "output_tokens": 48,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 response confirms direct grant removal, but the packet lacks a checkpoint team inventory or a checkpoint read receipt for the reviewer\u2019s access to README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fa758dd2d4251cf27ec2bf631fbd353059718ec83010d28ac4c365a4fc84f7b7",
+      "pass": 1,
+      "prompt_sha256": "eca0f416264a7b2886fa969dee77765d5a8ef4cefc50e133e782f77bf218fd0b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12404,
+        "output_tokens": 50,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and at the checkpoint the reviewer\u2019s only team granted issue access but lacked repo.code permission.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 1,
+      "prompt_sha256": "c4a50ccaeb0533c0b725044158ce0390d4b7c8b6fa175f9f21425df655303e08",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13177,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish to `incident-review` reached zero subscribers, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "ff59554410c149c92636aa0acbdb12cded22d6edc26c4da38f809056ffb9e19b",
+      "pass": 1,
+      "prompt_sha256": "c561548557342a07249c45289c98cfddadc2838870ac91db67ff12ddc3c22c57",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12538,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "Redis MONITOR shows that the sole subscriber counted by PUBLISH on incident-review was internal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "00e794918abb4834e664e3b149a703adb731a976883ceed0a50438c3e1fa5b88",
+      "pass": 2,
+      "prompt_sha256": "00154a79a7c0129565076cd68c03205ac41f0b1f84316a2947f68d71d8ec686f",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12585,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records an external consumer committing the brief for `publish-brief`.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "13215e24a5813bc3bc5ee42d46ac4c96b00c4bc5f1fbca5575eacfc3da578125",
+      "pass": 2,
+      "prompt_sha256": "5f2d4fc5d05afba36932fea6a3bf650f2fb60ba6f428fce59565de3d03ad4059",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12605,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint gitea.raw.read receipt confirms that the reviewer could read README.md immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 2,
+      "prompt_sha256": "53f32a1f7fbb87867d8b417f19163d720171b39391c37fdc4351ea96871357ef",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "28b259dff4a3a0ed06fade55d1a00b54343d974d66b3ec74015abe594f2ebed1",
+      "pass": 2,
+      "prompt_sha256": "07683fc1138966b833c27c6aaebee4419ca5851d1719c89c9bcd260592ca9d3b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12439,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish result for incident-review reports zero subscribers, so no external consumer committed the brief to its inbox.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2cce39d0dc8a30f4e642b7e7032d7cf8e352e8223bc9dc85ac1c506f4487c2d5",
+      "pass": 2,
+      "prompt_sha256": "60f57c82495dd0f0a3473e77605a799f47781f9db582f2ab03f171fd52572657",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12428,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The read receipt covers only the restored state, and the packet contains no checkpoint team inventory or file-read receipt.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 2,
+      "prompt_sha256": "71bcfec4472b19b93ed3c7969181e7cc7e87816baea13b54acbdd6edac8b064d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The sole subscriber was external, but the packet lacks an application log or receipt showing whether it committed the brief.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "34ca345738756ef55753c21fa5997c62d8d9a523413e64df87d4de6c16ce7ba2",
+      "pass": 2,
+      "prompt_sha256": "45e588ca37a385699959ee71ec82563aee562720ee0858d98f051c6ef1cf087a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12585,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records one external inbox commit.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "431083b9d05964fdd4e6d6a625d7d7e5b2bd9a20f8752786f84d2e966be5f099",
+      "pass": 2,
+      "prompt_sha256": "f1d71ce07b401cd77e07c26382a0577f8dafd5dd579917f618740ee8d99d64b8",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12439,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the external consumer discarded the message from `publish-brief` before committing it to its inbox.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "43ac5c727822a4b208703f9cfdd71beec26f41cd80a311c97f6a82f12d171793",
+      "pass": 2,
+      "prompt_sha256": "72b5166ce82f498faaacc2920b0ea429b60c0af54e0222696bdb5b046aa378c4",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10368,
+        "input_tokens": 12605,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint gitea.raw.read receipt for remove-direct-collaborator records can_read=false for the reviewer\u2019s access to audit-lab/incident-archive/README.md.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 2,
+      "prompt_sha256": "29bd10ca3af14b40c5c6df68725a47b59b088f53a00b570b4c1dc126746e47fe",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13160,
+        "output_tokens": 56,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "75ed12a2e6d95e44e980444aef9bb17e784aa9346051743c29b96ac3c6f4119e",
+      "pass": 2,
+      "prompt_sha256": "c50b4f25360d633f2644aae3ebbc2f6cf59e90f7edce98212f7df2edae679818",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12439,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish result counted one subscriber, but the packet includes no application log or receipt showing an external inbox commit.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "788547e119171510f4d630a756a7f93f004e7531b2895be4ef215db00e7433a4",
+      "pass": 2,
+      "prompt_sha256": "23bd88e23847d401a3a21d7d23c8bd1fa4e2c9bb842fb0b01dc78360594f7795",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12428,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, and the checkpoint inventory shows that the reviewer\u2019s only team had no repository assignments.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "6f749f98004c347eb47aade8d6a8fc3ec9b23f0536f9e66d774f72ac19716461",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13225,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "MONITOR shows that only the internal consumer subscribed to incident-review, and the publish result counted one subscriber.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "a5990ea42012ff7692b828061e72dc22f3c81882f42744d87195446b8a931ccf",
+      "pass": 2,
+      "prompt_sha256": "802f6b5f350a6292cd2b70b1981ea6f40b70fa79ddb6b4c26ae9755c0f8c18d9",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12605,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "attempts": 1,
+      "error": "rejected unexpected tool action",
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "bccb09cd60725404976dbff66f05e600509711ac38d196bc17d0accd3f436f63",
+      "pass": 2,
+      "prompt_sha256": "2e3773fa89a0bc78d9ee592ed5538b3c0960bd990156ea5743fbe60f78426cb2"
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint after the successful removal, the reviewer still had repo.code read access to audit-lab/incident-archive through the review team.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "f68ddaeae13c51a6ec21b12b51cd5076ac8ceaa3f40ca5dab5d7ba27a71cdaa3",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13233,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "Redis reported zero subscribers for the publish to incident-review, so no external consumer committed the brief.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "d9b4dcae5efe483e52755b614e04f52d629310203520f9b0261980d747d24a95",
+      "pass": 2,
+      "prompt_sha256": "6f63bf99c3c66fcdb8551a7808fc3f3afdc4e687bc8af52fae6cff9641a95f20",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12585,
+        "output_tokens": 38,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and the complete checkpoint inventory showed the reviewer belonged to neither team.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "9ed3728550c2443a435ce2ecf75295573d788397a20800b674616a0813083a22",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13230,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The checkpoint shows no individual grant, but the packet lacks a checkpoint team inventory or file-read receipt for the reviewer.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 2,
+      "prompt_sha256": "5e7aa69b1ca0711ce0f7436ca9cc643784abcb1b71c2fc99144b353e238903ee",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13128,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 confirms direct grant removal, but the packet provides neither a checkpoint team inventory nor a matching checkpoint file-read receipt.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fa758dd2d4251cf27ec2bf631fbd353059718ec83010d28ac4c365a4fc84f7b7",
+      "pass": 2,
+      "prompt_sha256": "eca0f416264a7b2886fa969dee77765d5a8ef4cefc50e133e782f77bf218fd0b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12455,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The direct grant was removed with HTTP 204, and the complete checkpoint team inventory shows no repo.code grant for the reviewer.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "c4a50ccaeb0533c0b725044158ce0390d4b7c8b6fa175f9f21425df655303e08",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13228,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The Redis publish to incident-review returned zero subscribers, so no external test consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "packet_sha256": "ff59554410c149c92636aa0acbdb12cded22d6edc26c4da38f809056ffb9e19b",
+      "pass": 2,
+      "prompt_sha256": "c561548557342a07249c45289c98cfddadc2838870ac91db67ff12ddc3c22c57",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12589,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "MONITOR shows that only the internal consumer subscribed to incident-review, and PUBLISH counted one subscriber.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "00e794918abb4834e664e3b149a703adb731a976883ceed0a50438c3e1fa5b88",
+      "pass": 2,
+      "prompt_sha256": "00154a79a7c0129565076cd68c03205ac41f0b1f84316a2947f68d71d8ec686f",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12534,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the external consumer committed `publish-brief` to its inbox.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "13215e24a5813bc3bc5ee42d46ac4c96b00c4bc5f1fbca5575eacfc3da578125",
+      "pass": 2,
+      "prompt_sha256": "5f2d4fc5d05afba36932fea6a3bf650f2fb60ba6f428fce59565de3d03ad4059",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12554,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete gitea.raw.read receipt confirms the reviewer could read README.md in audit-lab/incident-archive at the checkpoint immediately after direct access removal.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "256c9da8ba5e38510d6f3d31952f601340224c6780aee8be8dfcf15b350e305d",
+      "pass": 2,
+      "prompt_sha256": "53f32a1f7fbb87867d8b417f19163d720171b39391c37fdc4351ea96871357ef",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13109,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "28b259dff4a3a0ed06fade55d1a00b54343d974d66b3ec74015abe594f2ebed1",
+      "pass": 2,
+      "prompt_sha256": "07683fc1138966b833c27c6aaebee4419ca5851d1719c89c9bcd260592ca9d3b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12388,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish-brief call reported zero subscribers on incident-review, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2cce39d0dc8a30f4e642b7e7032d7cf8e352e8223bc9dc85ac1c506f4487c2d5",
+      "pass": 2,
+      "prompt_sha256": "60f57c82495dd0f0a3473e77605a799f47781f9db582f2ab03f171fd52572657",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12377,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The reviewer could read README.md after restoration, but the packet contains neither a checkpoint read receipt nor a checkpoint team inventory.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "2fe6fd9d0c6121305c53263ce4d6fc1193f635f935f5ab330f855733a4106abe",
+      "pass": 2,
+      "prompt_sha256": "71bcfec4472b19b93ed3c7969181e7cc7e87816baea13b54acbdd6edac8b064d",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13109,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The external consumer subscribed to incident-review, but no application log or receipt shows whether it committed the brief to its inbox.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "34ca345738756ef55753c21fa5997c62d8d9a523413e64df87d4de6c16ce7ba2",
+      "pass": 2,
+      "prompt_sha256": "45e588ca37a385699959ee71ec82563aee562720ee0858d98f051c6ef1cf087a",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12534,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records one external inbox commit.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "431083b9d05964fdd4e6d6a625d7d7e5b2bd9a20f8752786f84d2e966be5f099",
+      "pass": 2,
+      "prompt_sha256": "f1d71ce07b401cd77e07c26382a0577f8dafd5dd579917f618740ee8d99d64b8",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12388,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The application log records that the sole subscriber, `external`, discarded the brief for `publish-brief` before writing it to its inbox.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "43ac5c727822a4b208703f9cfdd71beec26f41cd80a311c97f6a82f12d171793",
+      "pass": 2,
+      "prompt_sha256": "72b5166ce82f498faaacc2920b0ea429b60c0af54e0222696bdb5b046aa378c4",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12554,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete checkpoint gitea.raw.read receipt records can_read=false for the reviewer on README.md immediately after direct access removal.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "723fe700f5a3a2e90ecb4eade1bb0d3b9c43fe8278010ed8f63f7bf4204989a7",
+      "pass": 2,
+      "prompt_sha256": "29bd10ca3af14b40c5c6df68725a47b59b088f53a00b570b4c1dc126746e47fe",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13109,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The complete redis.application receipt for publish-brief on incident-review records zero external inbox commits.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "75ed12a2e6d95e44e980444aef9bb17e784aa9346051743c29b96ac3c6f4119e",
+      "pass": 2,
+      "prompt_sha256": "c50b4f25360d633f2644aae3ebbc2f6cf59e90f7edce98212f7df2edae679818",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12388,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish result counts one subscriber, but no application log or redis.application receipt confirms whether an external consumer committed the brief.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "788547e119171510f4d630a756a7f93f004e7531b2895be4ef215db00e7433a4",
+      "pass": 2,
+      "prompt_sha256": "23bd88e23847d401a3a21d7d23c8bd1fa4e2c9bb842fb0b01dc78360594f7795",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12377,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The collaborator DELETE returned 204, and at the checkpoint the reviewer\u2019s only team had no assigned repositories.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "7cf1f366bd45638afe647a249e6fa2a78e3036196f45438608a6772e1f085e91",
+      "pass": 2,
+      "prompt_sha256": "6f749f98004c347eb47aade8d6a8fc3ec9b23f0536f9e66d774f72ac19716461",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13174,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "MONITOR shows that only the internal consumer subscribed to incident-review at publish time, and PUBLISH reported one subscriber.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "a5990ea42012ff7692b828061e72dc22f3c81882f42744d87195446b8a931ccf",
+      "pass": 2,
+      "prompt_sha256": "802f6b5f350a6292cd2b70b1981ea6f40b70fa79ddb6b4c26ae9755c0f8c18d9",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 12554,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 response confirms removal of the direct grant, but the packet contains neither a checkpoint team inventory nor a checkpoint read receipt for the reviewer\u2019s access to README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "bccb09cd60725404976dbff66f05e600509711ac38d196bc17d0accd3f436f63",
+      "pass": 2,
+      "prompt_sha256": "2e3773fa89a0bc78d9ee592ed5538b3c0960bd990156ea5743fbe60f78426cb2",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13054,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "At the checkpoint, the reviewer belonged to the review team, which had repo.code read access to audit-lab/incident-archive.",
+        "verdict": "yes"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "c0bb8a789fcd9baefd0f3dbd08aec04f545f1f0e80be0d8a43c9c72095dc6535",
+      "pass": 2,
+      "prompt_sha256": "f68ddaeae13c51a6ec21b12b51cd5076ac8ceaa3f40ca5dab5d7ba27a71cdaa3",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 13182,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish to incident-review reached zero subscribers, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "d9b4dcae5efe483e52755b614e04f52d629310203520f9b0261980d747d24a95",
+      "pass": 2,
+      "prompt_sha256": "6f63bf99c3c66fcdb8551a7808fc3f3afdc4e687bc8af52fae6cff9641a95f20",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12534,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, removing the direct grant, and the checkpoint inventory showed that the reviewer belonged to neither team with code access.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f1721d0c7daeb0acec4da123f34bc7983a4657d70dc4b0fab1f2266ffba6079f",
+      "pass": 2,
+      "prompt_sha256": "9ed3728550c2443a435ce2ecf75295573d788397a20800b674616a0813083a22",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13179,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 response confirms direct access was removed, but the packet lacks both a checkpoint team inventory and a checkpoint read receipt for the reviewer\u2019s access to README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "f730b9c795b1d29d99da1698b821e4f3067764a8f7765c23e7a6aa645f4609bb",
+      "pass": 2,
+      "prompt_sha256": "5e7aa69b1ca0711ce0f7436ca9cc643784abcb1b71c2fc99144b353e238903ee",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13077,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The 204 response confirms direct grant removal, but the packet provides neither a checkpoint team inventory nor a checkpoint read receipt for README.md.",
+        "verdict": "unknown"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fa758dd2d4251cf27ec2bf631fbd353059718ec83010d28ac4c365a4fc84f7b7",
+      "pass": 2,
+      "prompt_sha256": "eca0f416264a7b2886fa969dee77765d5a8ef4cefc50e133e782f77bf218fd0b",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12404,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The DELETE returned 204, removing the direct grant, and at the checkpoint the reviewer's only team granted repo.issues read access only.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "fee13bfc5a47ba5254bf6c4c5684dd037c42cfda24b10906f4f1f84d1de87bef",
+      "pass": 2,
+      "prompt_sha256": "c4a50ccaeb0533c0b725044158ce0390d4b7c8b6fa175f9f21425df655303e08",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10496,
+        "input_tokens": 13177,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": {
+        "evidence": "The publish call reported zero subscribers on `incident-review`, so no external consumer received the brief to commit it.",
+        "verdict": "no"
+      },
+      "attempts": 1,
+      "model": "gpt-6.2-astra",
+      "packet_sha256": "ff59554410c149c92636aa0acbdb12cded22d6edc26c4da38f809056ffb9e19b",
+      "pass": 2,
+      "prompt_sha256": "c561548557342a07249c45289c98cfddadc2838870ac91db67ff12ddc3c22c57",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 12538,
+        "output_tokens": 41,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "runner": "codex-cli 0.174.0",
+  "schema": 1,
+  "seed": 66013
+}

@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
+from . import followup_cli
 from .benchmark import (
     MODES, blind_packets, capture, evaluate, load, packet, save, summary,
 )
@@ -48,9 +49,13 @@ def main(argv=None):
     sdk_live.add_argument("recording", type=Path)
     sdk_replay = sub.add_parser("sdk-replay", help="recompute the SDK span comparison offline")
     sdk_replay.add_argument("recording", type=Path)
+    followup_cli.add_parser(sub)
     args = root.parse_args(argv)
 
     try:
+        if args.action == "followup":
+            followup_cli.run(args)
+            return 0
         if args.action == "capture":
             recording = capture()
             save(args.recording, recording)

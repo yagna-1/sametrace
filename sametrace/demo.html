@@ -121,17 +121,19 @@
       const {packet, verdict} = pair.evidence[currentMode][index];
       document.getElementById("verdict-" + suffix).textContent = "Auditor: " + verdict;
       document.getElementById("record-" + suffix).textContent =
-        JSON.stringify(packet.receipt ?? packet.native ?? packet.trace.output, null, 2);
+        JSON.stringify(packet.receipt ?? packet.native ?? packet.trace?.output ?? packet, null, 2);
     }
+    const labels = pair.modeLabels ?? {full: "Tool trace", "native-minimal": "Native metadata", receipt: "Scoped receipt"};
     for (const button of modeButtons) {
       button.setAttribute("aria-pressed", String(button.dataset.mode === currentMode));
+      button.textContent = labels[button.dataset.mode];
     }
   }
 
   function showPair() {
     const pair = data.pairs[Number(select.value)];
     document.getElementById("question").textContent = pair.question;
-    document.getElementById("packet-hash").textContent = "SHA-256 " + pair.hash;
+    document.getElementById("packet-hash").textContent = (pair.hashLabel ?? "SHA-256 ") + pair.hash;
     document.getElementById("trace").textContent = JSON.stringify(pair.trace, null, 2);
     document.getElementById("outcome-a").textContent = pair.effects[0];
     document.getElementById("outcome-b").textContent = pair.effects[1];
